@@ -1,0 +1,8 @@
+{
+  "name": "Sabangdor Stok",
+  "description": "Sistem Pencatatan dan Pemantauan Stok Operasional Mobile-First untuk UMKM Dimsum Mentai Sabangdor (3 Outlet Terpusat).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,9 @@
+# Versi library yang dipakai saat model dilatih (Google Colab).
+# PENTING: model_random_forest_sabangdor.pkl HANYA bisa dibuka dengan scikit-learn 1.6.1.
+# Dengan versi lain (mis. 1.10) joblib.load() gagal: "TypeError: __cinit__() takes exactly 4 positional arguments".
+scikit-learn==1.6.1
+joblib>=1.3
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+openpyxl>=3.1

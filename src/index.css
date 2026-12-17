@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #de3522;
+  --color-brand-dark: #b92717;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-soft-ping: soft-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+  --animate-float: float 4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+@keyframes soft-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  80%,
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #f8fafc;
+    background-image:
+      radial-gradient(1200px 500px at 100% -10%, rgba(222, 53, 34, 0.07), transparent 60%),
+      radial-gradient(900px 400px at -10% 0%, rgba(245, 158, 11, 0.06), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  code,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+@layer components {
+  /* Kartu dasar: lembut, sedikit terangkat saat disentuh/hover */
+  .card {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgb(226 232 240);
+    border-radius: 1rem;
+    box-shadow:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 4px 16px -8px rgba(15, 23, 42, 0.08);
+    transition:
+      box-shadow 0.25s ease,
+      transform 0.25s ease,
+      border-color 0.25s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 2px 4px rgba(15, 23, 42, 0.05),
+      0 12px 28px -12px rgba(15, 23, 42, 0.18);
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, #e2e8f0 0%, #f1f5f9 40%, #e2e8f0 80%);
+    background-size: 800px 100%;
+    animation: var(--animate-shimmer);
+  }
+
+  .btn-primary {
+    background-image: linear-gradient(135deg, #ef4a33 0%, #de3522 45%, #c22a18 100%);
+    box-shadow: 0 6px 16px -6px rgba(222, 53, 34, 0.55);
+    transition:
+      box-shadow 0.2s ease,
+      filter 0.2s ease,
+      transform 0.15s ease;
+  }
+
+  .btn-primary:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 10px 22px -8px rgba(222, 53, 34, 0.6);
+  }
+
+  .btn-primary:active {
+    transform: scale(0.985);
+  }
+
+  .field {
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease,
+      background-color 0.2s ease;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

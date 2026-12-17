@@ -1,0 +1,2 @@
+stokAwal,stokMasuk,pemakaian,stokAkhir,minStock,rataPemakaian,prediksiRisiko,probabilitas_RENDAH,probabilitas_SEDANG,probabilitas_TINGGI
+100,20,80,40,30,10,RENDAH,0.61,0.37,0.02

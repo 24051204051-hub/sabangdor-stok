@@ -1,0 +1,1021 @@
+tanggal,itemId,itemName,category,unit,stokAwal,stokMasuk,pemakaian,stokAkhir,minStock,rataPemakaian,estimasiHariHabis,labelRisiko,jenisData,stokAkhir_Hitung,cek_stok
+2026-01-01,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,12.0,0.0,0.75,11.25,5.0,0.75,15.0,RENDAH,SINTETIS,11.25,True
+2026-01-02,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,11.25,0.0,1.44,9.81,5.0,1.1,8.96,RENDAH,SINTETIS,9.81,True
+2026-01-03,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,9.81,0.0,1.18,8.63,5.0,1.12,7.68,RENDAH,SINTETIS,8.63,True
+2026-01-04,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.63,0.0,1.02,7.61,5.0,1.1,6.93,SEDANG,SINTETIS,7.61,True
+2026-01-05,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.61,0.0,0.49,7.12,5.0,0.98,7.3,RENDAH,SINTETIS,7.12,True
+2026-01-06,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.12,0.0,0.49,6.63,5.0,0.9,7.41,RENDAH,SINTETIS,6.63,True
+2026-01-07,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.63,0.0,0.37,6.26,5.0,0.82,7.63,RENDAH,SINTETIS,6.26,True
+2026-01-08,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.26,0.0,1.34,4.92,5.0,0.9,5.44,SEDANG,SINTETIS,4.92,True
+2026-01-09,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,4.92,0.0,1.02,3.9,5.0,0.84,4.62,SEDANG,SINTETIS,3.9,True
+2026-01-10,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.9,0.0,1.15,2.75,5.0,0.84,3.27,SEDANG,SINTETIS,2.75,True
+2026-01-11,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,2.75,7.5,0.32,9.93,5.0,0.74,13.42,RENDAH,SINTETIS,9.93,True
+2026-01-12,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,9.93,0.0,1.46,8.47,5.0,0.88,9.64,RENDAH,SINTETIS,8.47,True
+2026-01-13,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.47,0.0,1.3,7.17,5.0,0.99,7.21,RENDAH,SINTETIS,7.17,True
+2026-01-14,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.17,0.0,0.55,6.62,5.0,1.02,6.49,SEDANG,SINTETIS,6.62,True
+2026-01-15,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.62,0.0,0.52,6.1,5.0,0.9,6.76,SEDANG,SINTETIS,6.1,True
+2026-01-16,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.1,0.0,0.52,5.58,5.0,0.83,6.71,SEDANG,SINTETIS,5.58,True
+2026-01-17,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,5.58,0.0,0.67,4.91,5.0,0.76,6.44,SEDANG,SINTETIS,4.91,True
+2026-01-18,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,4.91,0.0,0.93,3.98,5.0,0.85,4.68,SEDANG,SINTETIS,3.98,True
+2026-01-19,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.98,0.0,0.82,3.16,5.0,0.76,4.17,SEDANG,SINTETIS,3.16,True
+2026-01-20,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.16,7.5,0.65,10.01,5.0,0.67,15.04,RENDAH,SINTETIS,10.01,True
+2026-01-21,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,10.01,0.0,1.03,8.98,5.0,0.73,12.23,RENDAH,SINTETIS,8.98,True
+2026-01-22,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.98,0.0,0.47,8.51,5.0,0.73,11.7,RENDAH,SINTETIS,8.51,True
+2026-01-23,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.51,0.0,0.65,7.86,5.0,0.75,10.54,RENDAH,SINTETIS,7.86,True
+2026-01-24,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.86,0.0,0.74,7.12,5.0,0.76,9.42,RENDAH,SINTETIS,7.12,True
+2026-01-25,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.12,0.0,0.85,6.27,5.0,0.74,8.42,RENDAH,SINTETIS,6.27,True
+2026-01-26,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.27,0.0,1.24,5.03,5.0,0.8,6.25,SEDANG,SINTETIS,5.03,True
+2026-01-27,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,5.03,0.0,0.54,4.49,5.0,0.79,5.69,SEDANG,SINTETIS,4.49,True
+2026-01-28,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,4.49,0.0,0.92,3.57,5.0,0.77,4.62,SEDANG,SINTETIS,3.57,True
+2026-01-29,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.57,0.0,1.01,2.56,5.0,0.85,3.01,SEDANG,SINTETIS,2.56,True
+2026-01-30,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,2.56,7.5,0.36,9.7,5.0,0.81,12.0,RENDAH,SINTETIS,9.7,True
+2026-01-31,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,9.7,0.0,1.03,8.67,5.0,0.85,10.2,RENDAH,SINTETIS,8.67,True
+2026-02-01,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.67,0.0,0.5,8.17,5.0,0.8,10.21,RENDAH,SINTETIS,8.17,True
+2026-02-02,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.17,0.0,0.38,7.79,5.0,0.68,11.5,RENDAH,SINTETIS,7.79,True
+2026-02-03,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.79,0.0,1.44,6.35,5.0,0.81,7.88,RENDAH,SINTETIS,6.35,True
+2026-02-04,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.35,0.0,1.46,4.89,5.0,0.88,5.54,SEDANG,SINTETIS,4.89,True
+2026-02-05,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,4.89,0.0,1.27,3.62,5.0,0.92,3.93,SEDANG,SINTETIS,3.62,True
+2026-02-06,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.62,0.0,0.67,2.95,5.0,0.96,3.06,SEDANG,SINTETIS,2.95,True
+2026-02-07,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,2.95,7.5,0.42,10.03,5.0,0.88,11.43,RENDAH,SINTETIS,10.03,True
+2026-02-08,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,10.03,0.0,1.12,8.91,5.0,0.97,9.23,RENDAH,SINTETIS,8.91,True
+2026-02-09,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.91,0.0,0.83,8.08,5.0,1.03,7.84,RENDAH,SINTETIS,8.08,True
+2026-02-10,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.08,0.0,0.45,7.63,5.0,0.89,8.59,RENDAH,SINTETIS,7.63,True
+2026-02-11,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.63,0.0,0.89,6.74,5.0,0.81,8.35,RENDAH,SINTETIS,6.74,True
+2026-02-12,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.74,0.0,0.34,6.4,5.0,0.67,9.49,RENDAH,SINTETIS,6.4,True
+2026-02-13,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.4,0.0,1.39,5.01,5.0,0.78,6.45,SEDANG,SINTETIS,5.01,True
+2026-02-14,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,5.01,0.0,0.61,4.4,5.0,0.8,5.47,SEDANG,SINTETIS,4.4,True
+2026-02-15,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,4.4,0.0,1.1,3.3,5.0,0.8,4.12,SEDANG,SINTETIS,3.3,True
+2026-02-16,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.3,7.5,0.67,10.13,5.0,0.78,13.01,RENDAH,SINTETIS,10.13,True
+2026-02-17,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,10.13,0.0,0.92,9.21,5.0,0.85,10.89,RENDAH,SINTETIS,9.21,True
+2026-02-18,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,9.21,0.0,0.96,8.25,5.0,0.86,9.64,RENDAH,SINTETIS,8.25,True
+2026-02-19,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.25,0.0,0.52,7.73,5.0,0.88,8.77,RENDAH,SINTETIS,7.73,True
+2026-02-20,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.73,0.0,1.46,6.27,5.0,0.89,7.03,RENDAH,SINTETIS,6.27,True
+2026-02-21,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.27,0.0,1.23,5.04,5.0,0.98,5.14,SEDANG,SINTETIS,5.04,True
+2026-02-22,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,5.04,0.0,1.43,3.61,5.0,1.03,3.51,SEDANG,SINTETIS,3.61,True
+2026-02-23,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,3.61,0.0,1.37,2.24,5.0,1.13,1.99,TINGGI,SINTETIS,2.24,True
+2026-02-24,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,2.24,7.5,1.02,8.72,5.0,1.14,7.64,RENDAH,SINTETIS,8.72,True
+2026-02-25,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,8.72,0.0,1.41,7.31,5.0,1.21,6.06,SEDANG,SINTETIS,7.31,True
+2026-02-26,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,7.31,0.0,0.41,6.9,5.0,1.19,5.8,SEDANG,SINTETIS,6.9,True
+2026-02-27,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.9,0.0,0.54,6.36,5.0,1.06,6.01,SEDANG,SINTETIS,6.36,True
+2026-02-28,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.36,0.0,0.35,6.01,5.0,0.93,6.44,SEDANG,SINTETIS,6.01,True
+2026-03-01,bb-1,Adonan Dimsum Ayam,Bahan Baku,kg,6.01,0.0,0.69,5.32,5.0,0.83,6.43,SEDANG,SINTETIS,5.32,True
+2026-01-01,bb-2,Kulit Dimsum,Bahan Baku,pack,10.0,0.0,0.92,9.08,6.0,0.92,9.87,RENDAH,SINTETIS,9.08,True
+2026-01-02,bb-2,Kulit Dimsum,Bahan Baku,pack,9.08,0.0,0.75,8.33,6.0,0.84,9.98,RENDAH,SINTETIS,8.33,True
+2026-01-03,bb-2,Kulit Dimsum,Bahan Baku,pack,8.33,0.0,1.55,6.78,6.0,1.07,6.32,SEDANG,SINTETIS,6.78,True
+2026-01-04,bb-2,Kulit Dimsum,Bahan Baku,pack,6.78,0.0,0.87,5.91,6.0,1.02,5.78,SEDANG,SINTETIS,5.91,True
+2026-01-05,bb-2,Kulit Dimsum,Bahan Baku,pack,5.91,0.0,0.76,5.15,6.0,0.97,5.31,SEDANG,SINTETIS,5.15,True
+2026-01-06,bb-2,Kulit Dimsum,Bahan Baku,pack,5.15,0.0,1.14,4.01,6.0,1.0,4.02,SEDANG,SINTETIS,4.01,True
+2026-01-07,bb-2,Kulit Dimsum,Bahan Baku,pack,4.01,9.0,0.56,12.45,6.0,0.94,13.31,RENDAH,SINTETIS,12.45,True
+2026-01-08,bb-2,Kulit Dimsum,Bahan Baku,pack,12.45,0.0,1.52,10.93,6.0,1.02,10.7,RENDAH,SINTETIS,10.93,True
+2026-01-09,bb-2,Kulit Dimsum,Bahan Baku,pack,10.93,0.0,0.47,10.46,6.0,0.98,10.66,RENDAH,SINTETIS,10.46,True
+2026-01-10,bb-2,Kulit Dimsum,Bahan Baku,pack,10.46,0.0,1.78,8.68,6.0,1.01,8.56,RENDAH,SINTETIS,8.68,True
+2026-01-11,bb-2,Kulit Dimsum,Bahan Baku,pack,8.68,0.0,1.47,7.21,6.0,1.1,6.55,SEDANG,SINTETIS,7.21,True
+2026-01-12,bb-2,Kulit Dimsum,Bahan Baku,pack,7.21,0.0,0.65,6.56,6.0,1.08,6.05,SEDANG,SINTETIS,6.56,True
+2026-01-13,bb-2,Kulit Dimsum,Bahan Baku,pack,6.56,0.0,0.37,6.19,6.0,0.97,6.35,SEDANG,SINTETIS,6.19,True
+2026-01-14,bb-2,Kulit Dimsum,Bahan Baku,pack,6.19,0.0,1.53,4.66,6.0,1.11,4.19,SEDANG,SINTETIS,4.66,True
+2026-01-15,bb-2,Kulit Dimsum,Bahan Baku,pack,4.66,0.0,1.38,3.28,6.0,1.09,3.0,SEDANG,SINTETIS,3.28,True
+2026-01-16,bb-2,Kulit Dimsum,Bahan Baku,pack,3.28,9.0,1.41,10.87,6.0,1.23,8.86,RENDAH,SINTETIS,10.87,True
+2026-01-17,bb-2,Kulit Dimsum,Bahan Baku,pack,10.87,0.0,1.47,9.4,6.0,1.18,7.95,RENDAH,SINTETIS,9.4,True
+2026-01-18,bb-2,Kulit Dimsum,Bahan Baku,pack,9.4,0.0,0.47,8.93,6.0,1.04,8.59,RENDAH,SINTETIS,8.93,True
+2026-01-19,bb-2,Kulit Dimsum,Bahan Baku,pack,8.93,0.0,0.88,8.05,6.0,1.07,7.5,RENDAH,SINTETIS,8.05,True
+2026-01-20,bb-2,Kulit Dimsum,Bahan Baku,pack,8.05,0.0,0.53,7.52,6.0,1.1,6.86,SEDANG,SINTETIS,7.52,True
+2026-01-21,bb-2,Kulit Dimsum,Bahan Baku,pack,7.52,0.0,1.6,5.92,6.0,1.11,5.35,SEDANG,SINTETIS,5.92,True
+2026-01-22,bb-2,Kulit Dimsum,Bahan Baku,pack,5.92,0.0,1.26,4.66,6.0,1.09,4.28,SEDANG,SINTETIS,4.66,True
+2026-01-23,bb-2,Kulit Dimsum,Bahan Baku,pack,4.66,0.0,0.84,3.82,6.0,1.01,3.79,SEDANG,SINTETIS,3.82,True
+2026-01-24,bb-2,Kulit Dimsum,Bahan Baku,pack,3.82,9.0,0.45,12.37,6.0,0.86,14.36,RENDAH,SINTETIS,12.37,True
+2026-01-25,bb-2,Kulit Dimsum,Bahan Baku,pack,12.37,0.0,0.81,11.56,6.0,0.91,12.7,RENDAH,SINTETIS,11.56,True
+2026-01-26,bb-2,Kulit Dimsum,Bahan Baku,pack,11.56,0.0,0.83,10.73,6.0,0.9,11.88,RENDAH,SINTETIS,10.73,True
+2026-01-27,bb-2,Kulit Dimsum,Bahan Baku,pack,10.73,0.0,1.41,9.32,6.0,1.03,9.06,RENDAH,SINTETIS,9.32,True
+2026-01-28,bb-2,Kulit Dimsum,Bahan Baku,pack,9.32,0.0,1.28,8.04,6.0,0.98,8.18,RENDAH,SINTETIS,8.04,True
+2026-01-29,bb-2,Kulit Dimsum,Bahan Baku,pack,8.04,0.0,1.64,6.4,6.0,1.04,6.17,SEDANG,SINTETIS,6.4,True
+2026-01-30,bb-2,Kulit Dimsum,Bahan Baku,pack,6.4,0.0,1.04,5.36,6.0,1.07,5.03,SEDANG,SINTETIS,5.36,True
+2026-01-31,bb-2,Kulit Dimsum,Bahan Baku,pack,5.36,0.0,0.53,4.83,6.0,1.08,4.48,SEDANG,SINTETIS,4.83,True
+2026-02-01,bb-2,Kulit Dimsum,Bahan Baku,pack,4.83,0.0,1.39,3.44,6.0,1.16,2.97,TINGGI,SINTETIS,3.44,True
+2026-02-02,bb-2,Kulit Dimsum,Bahan Baku,pack,3.44,9.0,1.46,10.98,6.0,1.25,8.78,RENDAH,SINTETIS,10.98,True
+2026-02-03,bb-2,Kulit Dimsum,Bahan Baku,pack,10.98,0.0,1.17,9.81,6.0,1.22,8.07,RENDAH,SINTETIS,9.81,True
+2026-02-04,bb-2,Kulit Dimsum,Bahan Baku,pack,9.81,0.0,1.47,8.34,6.0,1.24,6.71,SEDANG,SINTETIS,8.34,True
+2026-02-05,bb-2,Kulit Dimsum,Bahan Baku,pack,8.34,0.0,1.07,7.27,6.0,1.16,6.26,SEDANG,SINTETIS,7.27,True
+2026-02-06,bb-2,Kulit Dimsum,Bahan Baku,pack,7.27,0.0,1.11,6.16,6.0,1.17,5.26,SEDANG,SINTETIS,6.16,True
+2026-02-07,bb-2,Kulit Dimsum,Bahan Baku,pack,6.16,0.0,0.98,5.18,6.0,1.24,4.19,SEDANG,SINTETIS,5.18,True
+2026-02-08,bb-2,Kulit Dimsum,Bahan Baku,pack,5.18,0.0,0.4,4.78,6.0,1.09,4.37,SEDANG,SINTETIS,4.78,True
+2026-02-09,bb-2,Kulit Dimsum,Bahan Baku,pack,4.78,0.0,0.52,4.26,6.0,0.96,4.44,SEDANG,SINTETIS,4.26,True
+2026-02-10,bb-2,Kulit Dimsum,Bahan Baku,pack,4.26,0.0,0.41,3.85,6.0,0.85,4.52,SEDANG,SINTETIS,3.85,True
+2026-02-11,bb-2,Kulit Dimsum,Bahan Baku,pack,3.85,9.0,1.28,11.57,6.0,0.82,14.04,RENDAH,SINTETIS,11.57,True
+2026-02-12,bb-2,Kulit Dimsum,Bahan Baku,pack,11.57,0.0,0.81,10.76,6.0,0.79,13.67,RENDAH,SINTETIS,10.76,True
+2026-02-13,bb-2,Kulit Dimsum,Bahan Baku,pack,10.76,0.0,1.09,9.67,6.0,0.78,12.33,RENDAH,SINTETIS,9.67,True
+2026-02-14,bb-2,Kulit Dimsum,Bahan Baku,pack,9.67,0.0,1.67,8.0,6.0,0.88,9.06,RENDAH,SINTETIS,8.0,True
+2026-02-15,bb-2,Kulit Dimsum,Bahan Baku,pack,8.0,0.0,0.72,7.28,6.0,0.93,7.84,RENDAH,SINTETIS,7.28,True
+2026-02-16,bb-2,Kulit Dimsum,Bahan Baku,pack,7.28,0.0,0.95,6.33,6.0,0.99,6.39,SEDANG,SINTETIS,6.33,True
+2026-02-17,bb-2,Kulit Dimsum,Bahan Baku,pack,6.33,0.0,1.45,4.88,6.0,1.14,4.29,SEDANG,SINTETIS,4.88,True
+2026-02-18,bb-2,Kulit Dimsum,Bahan Baku,pack,4.88,0.0,0.69,4.19,6.0,1.05,3.97,SEDANG,SINTETIS,4.19,True
+2026-02-19,bb-2,Kulit Dimsum,Bahan Baku,pack,4.19,9.0,0.47,12.72,6.0,1.01,12.65,RENDAH,SINTETIS,12.72,True
+2026-02-20,bb-2,Kulit Dimsum,Bahan Baku,pack,12.72,0.0,0.78,11.94,6.0,0.96,12.42,RENDAH,SINTETIS,11.94,True
+2026-02-21,bb-2,Kulit Dimsum,Bahan Baku,pack,11.94,0.0,0.59,11.35,6.0,0.81,14.06,RENDAH,SINTETIS,11.35,True
+2026-02-22,bb-2,Kulit Dimsum,Bahan Baku,pack,11.35,0.0,1.7,9.65,6.0,0.95,10.19,RENDAH,SINTETIS,9.65,True
+2026-02-23,bb-2,Kulit Dimsum,Bahan Baku,pack,9.65,0.0,1.52,8.13,6.0,1.03,7.9,RENDAH,SINTETIS,8.13,True
+2026-02-24,bb-2,Kulit Dimsum,Bahan Baku,pack,8.13,0.0,1.27,6.86,6.0,1.0,6.84,SEDANG,SINTETIS,6.86,True
+2026-02-25,bb-2,Kulit Dimsum,Bahan Baku,pack,6.86,0.0,1.61,5.25,6.0,1.13,4.63,SEDANG,SINTETIS,5.25,True
+2026-02-26,bb-2,Kulit Dimsum,Bahan Baku,pack,5.25,0.0,1.52,3.73,6.0,1.28,2.9,TINGGI,SINTETIS,3.73,True
+2026-02-27,bb-2,Kulit Dimsum,Bahan Baku,pack,3.73,9.0,0.63,12.1,6.0,1.26,9.58,RENDAH,SINTETIS,12.1,True
+2026-02-28,bb-2,Kulit Dimsum,Bahan Baku,pack,12.1,0.0,1.65,10.45,6.0,1.41,7.39,RENDAH,SINTETIS,10.45,True
+2026-03-01,bb-2,Kulit Dimsum,Bahan Baku,pack,10.45,0.0,1.14,9.31,6.0,1.33,6.98,SEDANG,SINTETIS,9.31,True
+2026-01-01,bb-3,Saus Mentai,Bahan Baku,gram,2500.0,0.0,253.79,2246.21,1000.0,253.79,8.85,RENDAH,SINTETIS,2246.21,True
+2026-01-02,bb-3,Saus Mentai,Bahan Baku,gram,2246.21,0.0,275.06,1971.15,1000.0,264.42,7.45,RENDAH,SINTETIS,1971.15,True
+2026-01-03,bb-3,Saus Mentai,Bahan Baku,gram,1971.15,0.0,136.32,1834.83,1000.0,221.72,8.28,RENDAH,SINTETIS,1834.83,True
+2026-01-04,bb-3,Saus Mentai,Bahan Baku,gram,1834.83,0.0,86.41,1748.42,1000.0,187.9,9.31,RENDAH,SINTETIS,1748.42,True
+2026-01-05,bb-3,Saus Mentai,Bahan Baku,gram,1748.42,0.0,114.7,1633.72,1000.0,173.26,9.43,RENDAH,SINTETIS,1633.72,True
+2026-01-06,bb-3,Saus Mentai,Bahan Baku,gram,1633.72,0.0,162.51,1471.21,1000.0,171.46,8.58,RENDAH,SINTETIS,1471.21,True
+2026-01-07,bb-3,Saus Mentai,Bahan Baku,gram,1471.21,0.0,256.32,1214.89,1000.0,183.59,6.62,SEDANG,SINTETIS,1214.89,True
+2026-01-08,bb-3,Saus Mentai,Bahan Baku,gram,1214.89,0.0,266.58,948.31,1000.0,185.41,5.11,SEDANG,SINTETIS,948.31,True
+2026-01-09,bb-3,Saus Mentai,Bahan Baku,gram,948.31,0.0,61.67,886.64,1000.0,154.93,5.72,SEDANG,SINTETIS,886.64,True
+2026-01-10,bb-3,Saus Mentai,Bahan Baku,gram,886.64,0.0,182.58,704.06,1000.0,161.54,4.36,SEDANG,SINTETIS,704.06,True
+2026-01-11,bb-3,Saus Mentai,Bahan Baku,gram,704.06,0.0,160.18,543.88,1000.0,172.08,3.16,SEDANG,SINTETIS,543.88,True
+2026-01-12,bb-3,Saus Mentai,Bahan Baku,gram,543.88,1500.0,113.31,1930.57,1000.0,171.88,11.23,RENDAH,SINTETIS,1930.57,True
+2026-01-13,bb-3,Saus Mentai,Bahan Baku,gram,1930.57,0.0,88.77,1841.8,1000.0,161.34,11.42,RENDAH,SINTETIS,1841.8,True
+2026-01-14,bb-3,Saus Mentai,Bahan Baku,gram,1841.8,0.0,141.03,1700.77,1000.0,144.87,11.74,RENDAH,SINTETIS,1700.77,True
+2026-01-15,bb-3,Saus Mentai,Bahan Baku,gram,1700.77,0.0,286.3,1414.47,1000.0,147.69,9.58,RENDAH,SINTETIS,1414.47,True
+2026-01-16,bb-3,Saus Mentai,Bahan Baku,gram,1414.47,0.0,137.57,1276.9,1000.0,158.53,8.05,RENDAH,SINTETIS,1276.9,True
+2026-01-17,bb-3,Saus Mentai,Bahan Baku,gram,1276.9,0.0,184.51,1092.39,1000.0,158.81,6.88,SEDANG,SINTETIS,1092.39,True
+2026-01-18,bb-3,Saus Mentai,Bahan Baku,gram,1092.39,0.0,228.72,863.67,1000.0,168.6,5.12,SEDANG,SINTETIS,863.67,True
+2026-01-19,bb-3,Saus Mentai,Bahan Baku,gram,863.67,0.0,147.27,716.4,1000.0,173.45,4.13,SEDANG,SINTETIS,716.4,True
+2026-01-20,bb-3,Saus Mentai,Bahan Baku,gram,716.4,0.0,293.23,423.17,1000.0,202.66,2.09,TINGGI,SINTETIS,423.17,True
+2026-01-21,bb-3,Saus Mentai,Bahan Baku,gram,423.17,1500.0,290.99,1632.18,1000.0,224.08,7.28,RENDAH,SINTETIS,1632.18,True
+2026-01-22,bb-3,Saus Mentai,Bahan Baku,gram,1632.18,0.0,120.43,1511.75,1000.0,200.39,7.54,RENDAH,SINTETIS,1511.75,True
+2026-01-23,bb-3,Saus Mentai,Bahan Baku,gram,1511.75,0.0,179.34,1332.41,1000.0,206.36,6.46,SEDANG,SINTETIS,1332.41,True
+2026-01-24,bb-3,Saus Mentai,Bahan Baku,gram,1332.41,0.0,132.21,1200.2,1000.0,198.88,6.03,SEDANG,SINTETIS,1200.2,True
+2026-01-25,bb-3,Saus Mentai,Bahan Baku,gram,1200.2,0.0,128.36,1071.84,1000.0,184.55,5.81,SEDANG,SINTETIS,1071.84,True
+2026-01-26,bb-3,Saus Mentai,Bahan Baku,gram,1071.84,0.0,68.85,1002.99,1000.0,173.34,5.79,SEDANG,SINTETIS,1002.99,True
+2026-01-27,bb-3,Saus Mentai,Bahan Baku,gram,1002.99,0.0,206.3,796.69,1000.0,160.93,4.95,SEDANG,SINTETIS,796.69,True
+2026-01-28,bb-3,Saus Mentai,Bahan Baku,gram,796.69,0.0,180.64,616.05,1000.0,145.16,4.24,SEDANG,SINTETIS,616.05,True
+2026-01-29,bb-3,Saus Mentai,Bahan Baku,gram,616.05,1500.0,72.35,2043.7,1000.0,138.29,14.78,RENDAH,SINTETIS,2043.7,True
+2026-01-30,bb-3,Saus Mentai,Bahan Baku,gram,2043.7,0.0,126.88,1916.82,1000.0,130.8,14.65,RENDAH,SINTETIS,1916.82,True
+2026-01-31,bb-3,Saus Mentai,Bahan Baku,gram,1916.82,0.0,277.98,1638.84,1000.0,151.62,10.81,RENDAH,SINTETIS,1638.84,True
+2026-02-01,bb-3,Saus Mentai,Bahan Baku,gram,1638.84,0.0,117.49,1521.35,1000.0,150.07,10.14,RENDAH,SINTETIS,1521.35,True
+2026-02-02,bb-3,Saus Mentai,Bahan Baku,gram,1521.35,0.0,94.77,1426.58,1000.0,153.77,9.28,RENDAH,SINTETIS,1426.58,True
+2026-02-03,bb-3,Saus Mentai,Bahan Baku,gram,1426.58,0.0,177.47,1249.11,1000.0,149.65,8.35,RENDAH,SINTETIS,1249.11,True
+2026-02-04,bb-3,Saus Mentai,Bahan Baku,gram,1249.11,0.0,296.56,952.55,1000.0,166.21,5.73,SEDANG,SINTETIS,952.55,True
+2026-02-05,bb-3,Saus Mentai,Bahan Baku,gram,952.55,0.0,118.09,834.46,1000.0,172.75,4.83,SEDANG,SINTETIS,834.46,True
+2026-02-06,bb-3,Saus Mentai,Bahan Baku,gram,834.46,0.0,221.31,613.15,1000.0,186.24,3.29,SEDANG,SINTETIS,613.15,True
+2026-02-07,bb-3,Saus Mentai,Bahan Baku,gram,613.15,1500.0,242.79,1870.36,1000.0,181.21,10.32,RENDAH,SINTETIS,1870.36,True
+2026-02-08,bb-3,Saus Mentai,Bahan Baku,gram,1870.36,0.0,117.03,1753.33,1000.0,181.15,9.68,RENDAH,SINTETIS,1753.33,True
+2026-02-09,bb-3,Saus Mentai,Bahan Baku,gram,1753.33,0.0,234.77,1518.56,1000.0,201.15,7.55,RENDAH,SINTETIS,1518.56,True
+2026-02-10,bb-3,Saus Mentai,Bahan Baku,gram,1518.56,0.0,148.27,1370.29,1000.0,196.97,6.96,SEDANG,SINTETIS,1370.29,True
+2026-02-11,bb-3,Saus Mentai,Bahan Baku,gram,1370.29,0.0,211.75,1158.54,1000.0,184.86,6.27,SEDANG,SINTETIS,1158.54,True
+2026-02-12,bb-3,Saus Mentai,Bahan Baku,gram,1158.54,0.0,212.05,946.49,1000.0,198.28,4.77,SEDANG,SINTETIS,946.49,True
+2026-02-13,bb-3,Saus Mentai,Bahan Baku,gram,946.49,0.0,188.59,757.9,1000.0,193.61,3.91,SEDANG,SINTETIS,757.9,True
+2026-02-14,bb-3,Saus Mentai,Bahan Baku,gram,757.9,0.0,81.67,676.23,1000.0,170.59,3.96,SEDANG,SINTETIS,676.23,True
+2026-02-15,bb-3,Saus Mentai,Bahan Baku,gram,676.23,1500.0,260.47,1915.76,1000.0,191.08,10.03,RENDAH,SINTETIS,1915.76,True
+2026-02-16,bb-3,Saus Mentai,Bahan Baku,gram,1915.76,0.0,136.99,1778.77,1000.0,177.11,10.04,RENDAH,SINTETIS,1778.77,True
+2026-02-17,bb-3,Saus Mentai,Bahan Baku,gram,1778.77,0.0,104.76,1674.01,1000.0,170.9,9.8,RENDAH,SINTETIS,1674.01,True
+2026-02-18,bb-3,Saus Mentai,Bahan Baku,gram,1674.01,0.0,69.79,1604.22,1000.0,150.62,10.65,RENDAH,SINTETIS,1604.22,True
+2026-02-19,bb-3,Saus Mentai,Bahan Baku,gram,1604.22,0.0,201.81,1402.41,1000.0,149.15,9.4,RENDAH,SINTETIS,1402.41,True
+2026-02-20,bb-3,Saus Mentai,Bahan Baku,gram,1402.41,0.0,222.62,1179.79,1000.0,154.02,7.66,RENDAH,SINTETIS,1179.79,True
+2026-02-21,bb-3,Saus Mentai,Bahan Baku,gram,1179.79,0.0,63.98,1115.81,1000.0,151.49,7.37,RENDAH,SINTETIS,1115.81,True
+2026-02-22,bb-3,Saus Mentai,Bahan Baku,gram,1115.81,0.0,182.9,932.91,1000.0,140.41,6.64,SEDANG,SINTETIS,932.91,True
+2026-02-23,bb-3,Saus Mentai,Bahan Baku,gram,932.91,0.0,114.36,818.55,1000.0,137.17,5.97,SEDANG,SINTETIS,818.55,True
+2026-02-24,bb-3,Saus Mentai,Bahan Baku,gram,818.55,0.0,214.84,603.71,1000.0,152.9,3.95,SEDANG,SINTETIS,603.71,True
+2026-02-25,bb-3,Saus Mentai,Bahan Baku,gram,603.71,1500.0,101.85,2001.86,1000.0,157.48,12.71,RENDAH,SINTETIS,2001.86,True
+2026-02-26,bb-3,Saus Mentai,Bahan Baku,gram,2001.86,0.0,225.83,1776.03,1000.0,160.91,11.04,RENDAH,SINTETIS,1776.03,True
+2026-02-27,bb-3,Saus Mentai,Bahan Baku,gram,1776.03,0.0,152.82,1623.21,1000.0,150.94,10.75,RENDAH,SINTETIS,1623.21,True
+2026-02-28,bb-3,Saus Mentai,Bahan Baku,gram,1623.21,0.0,284.82,1338.39,1000.0,182.49,7.33,RENDAH,SINTETIS,1338.39,True
+2026-03-01,bb-3,Saus Mentai,Bahan Baku,gram,1338.39,0.0,93.01,1245.38,1000.0,169.65,7.34,RENDAH,SINTETIS,1245.38,True
+2026-01-01,bb-4,Bakpao Mentah,Bahan Baku,pcs,28.0,0.0,2.84,25.16,20.0,2.84,8.86,RENDAH,SINTETIS,25.16,True
+2026-01-02,bb-4,Bakpao Mentah,Bahan Baku,pcs,25.16,0.0,1.74,23.42,20.0,2.29,10.23,RENDAH,SINTETIS,23.42,True
+2026-01-03,bb-4,Bakpao Mentah,Bahan Baku,pcs,23.42,0.0,5.64,17.78,20.0,3.41,5.22,SEDANG,SINTETIS,17.78,True
+2026-01-04,bb-4,Bakpao Mentah,Bahan Baku,pcs,17.78,0.0,5.41,12.37,20.0,3.91,3.17,SEDANG,SINTETIS,12.37,True
+2026-01-05,bb-4,Bakpao Mentah,Bahan Baku,pcs,12.37,30.0,2.44,39.93,20.0,3.61,11.05,RENDAH,SINTETIS,39.93,True
+2026-01-06,bb-4,Bakpao Mentah,Bahan Baku,pcs,39.93,0.0,4.37,35.56,20.0,3.74,9.51,RENDAH,SINTETIS,35.56,True
+2026-01-07,bb-4,Bakpao Mentah,Bahan Baku,pcs,35.56,0.0,5.12,30.44,20.0,3.94,7.73,RENDAH,SINTETIS,30.44,True
+2026-01-08,bb-4,Bakpao Mentah,Bahan Baku,pcs,30.44,0.0,3.86,26.58,20.0,4.08,6.51,SEDANG,SINTETIS,26.58,True
+2026-01-09,bb-4,Bakpao Mentah,Bahan Baku,pcs,26.58,0.0,3.74,22.84,20.0,4.37,5.23,SEDANG,SINTETIS,22.84,True
+2026-01-10,bb-4,Bakpao Mentah,Bahan Baku,pcs,22.84,0.0,2.36,20.48,20.0,3.9,5.25,SEDANG,SINTETIS,20.48,True
+2026-01-11,bb-4,Bakpao Mentah,Bahan Baku,pcs,20.48,0.0,1.65,18.83,20.0,3.36,5.6,SEDANG,SINTETIS,18.83,True
+2026-01-12,bb-4,Bakpao Mentah,Bahan Baku,pcs,18.83,0.0,5.51,13.32,20.0,3.8,3.5,SEDANG,SINTETIS,13.32,True
+2026-01-13,bb-4,Bakpao Mentah,Bahan Baku,pcs,13.32,30.0,5.52,37.8,20.0,3.97,9.53,RENDAH,SINTETIS,37.8,True
+2026-01-14,bb-4,Bakpao Mentah,Bahan Baku,pcs,37.8,0.0,4.24,33.56,20.0,3.84,8.74,RENDAH,SINTETIS,33.56,True
+2026-01-15,bb-4,Bakpao Mentah,Bahan Baku,pcs,33.56,0.0,2.83,30.73,20.0,3.69,8.32,RENDAH,SINTETIS,30.73,True
+2026-01-16,bb-4,Bakpao Mentah,Bahan Baku,pcs,30.73,0.0,2.88,27.85,20.0,3.57,7.8,RENDAH,SINTETIS,27.85,True
+2026-01-17,bb-4,Bakpao Mentah,Bahan Baku,pcs,27.85,0.0,4.68,23.17,20.0,3.9,5.94,SEDANG,SINTETIS,23.17,True
+2026-01-18,bb-4,Bakpao Mentah,Bahan Baku,pcs,23.17,0.0,5.51,17.66,20.0,4.45,3.97,SEDANG,SINTETIS,17.66,True
+2026-01-19,bb-4,Bakpao Mentah,Bahan Baku,pcs,17.66,0.0,5.46,12.2,20.0,4.45,2.74,TINGGI,SINTETIS,12.2,True
+2026-01-20,bb-4,Bakpao Mentah,Bahan Baku,pcs,12.2,30.0,4.94,37.26,20.0,4.36,8.54,RENDAH,SINTETIS,37.26,True
+2026-01-21,bb-4,Bakpao Mentah,Bahan Baku,pcs,37.26,0.0,4.28,32.98,20.0,4.37,7.55,RENDAH,SINTETIS,32.98,True
+2026-01-22,bb-4,Bakpao Mentah,Bahan Baku,pcs,32.98,0.0,1.6,31.38,20.0,4.19,7.48,RENDAH,SINTETIS,31.38,True
+2026-01-23,bb-4,Bakpao Mentah,Bahan Baku,pcs,31.38,0.0,1.98,29.4,20.0,4.06,7.23,RENDAH,SINTETIS,29.4,True
+2026-01-24,bb-4,Bakpao Mentah,Bahan Baku,pcs,29.4,0.0,5.51,23.89,20.0,4.18,5.71,SEDANG,SINTETIS,23.89,True
+2026-01-25,bb-4,Bakpao Mentah,Bahan Baku,pcs,23.89,0.0,4.11,19.78,20.0,3.98,4.97,SEDANG,SINTETIS,19.78,True
+2026-01-26,bb-4,Bakpao Mentah,Bahan Baku,pcs,19.78,0.0,1.24,18.54,20.0,3.38,5.49,SEDANG,SINTETIS,18.54,True
+2026-01-27,bb-4,Bakpao Mentah,Bahan Baku,pcs,18.54,0.0,1.69,16.85,20.0,2.92,5.78,SEDANG,SINTETIS,16.85,True
+2026-01-28,bb-4,Bakpao Mentah,Bahan Baku,pcs,16.85,0.0,4.38,12.47,20.0,2.93,4.26,SEDANG,SINTETIS,12.47,True
+2026-01-29,bb-4,Bakpao Mentah,Bahan Baku,pcs,12.47,30.0,1.22,41.25,20.0,2.88,14.34,RENDAH,SINTETIS,41.25,True
+2026-01-30,bb-4,Bakpao Mentah,Bahan Baku,pcs,41.25,0.0,1.97,39.28,20.0,2.87,13.67,RENDAH,SINTETIS,39.28,True
+2026-01-31,bb-4,Bakpao Mentah,Bahan Baku,pcs,39.28,0.0,3.83,35.45,20.0,2.63,13.46,RENDAH,SINTETIS,35.45,True
+2026-02-01,bb-4,Bakpao Mentah,Bahan Baku,pcs,35.45,0.0,4.52,30.93,20.0,2.69,11.49,RENDAH,SINTETIS,30.93,True
+2026-02-02,bb-4,Bakpao Mentah,Bahan Baku,pcs,30.93,0.0,4.33,26.6,20.0,3.13,8.49,RENDAH,SINTETIS,26.6,True
+2026-02-03,bb-4,Bakpao Mentah,Bahan Baku,pcs,26.6,0.0,2.28,24.32,20.0,3.22,7.56,RENDAH,SINTETIS,24.32,True
+2026-02-04,bb-4,Bakpao Mentah,Bahan Baku,pcs,24.32,0.0,4.62,19.7,20.0,3.25,6.06,SEDANG,SINTETIS,19.7,True
+2026-02-05,bb-4,Bakpao Mentah,Bahan Baku,pcs,19.7,0.0,2.34,17.36,20.0,3.41,5.09,SEDANG,SINTETIS,17.36,True
+2026-02-06,bb-4,Bakpao Mentah,Bahan Baku,pcs,17.36,0.0,2.76,14.6,20.0,3.53,4.14,SEDANG,SINTETIS,14.6,True
+2026-02-07,bb-4,Bakpao Mentah,Bahan Baku,pcs,14.6,0.0,4.78,9.82,20.0,3.66,2.68,TINGGI,SINTETIS,9.82,True
+2026-02-08,bb-4,Bakpao Mentah,Bahan Baku,pcs,9.82,30.0,4.32,35.5,20.0,3.63,9.77,RENDAH,SINTETIS,35.5,True
+2026-02-09,bb-4,Bakpao Mentah,Bahan Baku,pcs,35.5,0.0,5.28,30.22,20.0,3.77,8.02,RENDAH,SINTETIS,30.22,True
+2026-02-10,bb-4,Bakpao Mentah,Bahan Baku,pcs,30.22,0.0,4.36,25.86,20.0,4.07,6.36,SEDANG,SINTETIS,25.86,True
+2026-02-11,bb-4,Bakpao Mentah,Bahan Baku,pcs,25.86,0.0,3.93,21.93,20.0,3.97,5.53,SEDANG,SINTETIS,21.93,True
+2026-02-12,bb-4,Bakpao Mentah,Bahan Baku,pcs,21.93,0.0,1.65,20.28,20.0,3.87,5.24,SEDANG,SINTETIS,20.28,True
+2026-02-13,bb-4,Bakpao Mentah,Bahan Baku,pcs,20.28,0.0,2.97,17.31,20.0,3.9,4.44,SEDANG,SINTETIS,17.31,True
+2026-02-14,bb-4,Bakpao Mentah,Bahan Baku,pcs,17.31,0.0,2.47,14.84,20.0,3.57,4.16,SEDANG,SINTETIS,14.84,True
+2026-02-15,bb-4,Bakpao Mentah,Bahan Baku,pcs,14.84,0.0,2.37,12.47,20.0,3.29,3.79,SEDANG,SINTETIS,12.47,True
+2026-02-16,bb-4,Bakpao Mentah,Bahan Baku,pcs,12.47,30.0,5.87,36.6,20.0,3.37,10.85,RENDAH,SINTETIS,36.6,True
+2026-02-17,bb-4,Bakpao Mentah,Bahan Baku,pcs,36.6,0.0,3.09,33.51,20.0,3.19,10.5,RENDAH,SINTETIS,33.51,True
+2026-02-18,bb-4,Bakpao Mentah,Bahan Baku,pcs,33.51,0.0,5.48,28.03,20.0,3.41,8.21,RENDAH,SINTETIS,28.03,True
+2026-02-19,bb-4,Bakpao Mentah,Bahan Baku,pcs,28.03,0.0,4.23,23.8,20.0,3.78,6.29,SEDANG,SINTETIS,23.8,True
+2026-02-20,bb-4,Bakpao Mentah,Bahan Baku,pcs,23.8,0.0,5.02,18.78,20.0,4.08,4.61,SEDANG,SINTETIS,18.78,True
+2026-02-21,bb-4,Bakpao Mentah,Bahan Baku,pcs,18.78,0.0,3.61,15.17,20.0,4.24,3.58,SEDANG,SINTETIS,15.17,True
+2026-02-22,bb-4,Bakpao Mentah,Bahan Baku,pcs,15.17,0.0,3.97,11.2,20.0,4.47,2.51,TINGGI,SINTETIS,11.2,True
+2026-02-23,bb-4,Bakpao Mentah,Bahan Baku,pcs,11.2,30.0,3.56,37.64,20.0,4.14,9.1,RENDAH,SINTETIS,37.64,True
+2026-02-24,bb-4,Bakpao Mentah,Bahan Baku,pcs,37.64,0.0,2.14,35.5,20.0,4.0,8.87,RENDAH,SINTETIS,35.5,True
+2026-02-25,bb-4,Bakpao Mentah,Bahan Baku,pcs,35.5,0.0,4.67,30.83,20.0,3.89,7.93,RENDAH,SINTETIS,30.83,True
+2026-02-26,bb-4,Bakpao Mentah,Bahan Baku,pcs,30.83,0.0,2.55,28.28,20.0,3.65,7.76,RENDAH,SINTETIS,28.28,True
+2026-02-27,bb-4,Bakpao Mentah,Bahan Baku,pcs,28.28,0.0,1.32,26.96,20.0,3.12,8.65,RENDAH,SINTETIS,26.96,True
+2026-02-28,bb-4,Bakpao Mentah,Bahan Baku,pcs,26.96,0.0,4.3,22.66,20.0,3.22,7.05,RENDAH,SINTETIS,22.66,True
+2026-03-01,bb-4,Bakpao Mentah,Bahan Baku,pcs,22.66,0.0,2.05,20.61,20.0,2.94,7.01,RENDAH,SINTETIS,20.61,True
+2026-01-01,bb-5,Saus Bolognese,Bahan Baku,gram,900.0,0.0,142.86,757.14,500.0,142.86,5.3,SEDANG,SINTETIS,757.14,True
+2026-01-02,bb-5,Saus Bolognese,Bahan Baku,gram,757.14,0.0,144.47,612.67,500.0,143.67,4.26,SEDANG,SINTETIS,612.67,True
+2026-01-03,bb-5,Saus Bolognese,Bahan Baku,gram,612.67,0.0,139.78,472.89,500.0,142.37,3.32,SEDANG,SINTETIS,472.89,True
+2026-01-04,bb-5,Saus Bolognese,Bahan Baku,gram,472.89,0.0,74.42,398.47,500.0,125.38,3.18,SEDANG,SINTETIS,398.47,True
+2026-01-05,bb-5,Saus Bolognese,Bahan Baku,gram,398.47,0.0,31.85,366.62,500.0,106.68,3.44,SEDANG,SINTETIS,366.62,True
+2026-01-06,bb-5,Saus Bolognese,Bahan Baku,gram,366.62,0.0,141.4,225.22,500.0,112.46,2.0,TINGGI,SINTETIS,225.22,True
+2026-01-07,bb-5,Saus Bolognese,Bahan Baku,gram,225.22,750.0,81.38,893.84,500.0,108.02,8.27,RENDAH,SINTETIS,893.84,True
+2026-01-08,bb-5,Saus Bolognese,Bahan Baku,gram,893.84,0.0,146.0,747.84,500.0,108.47,6.89,SEDANG,SINTETIS,747.84,True
+2026-01-09,bb-5,Saus Bolognese,Bahan Baku,gram,747.84,0.0,145.63,602.21,500.0,108.64,5.54,SEDANG,SINTETIS,602.21,True
+2026-01-10,bb-5,Saus Bolognese,Bahan Baku,gram,602.21,0.0,132.36,469.85,500.0,107.58,4.37,SEDANG,SINTETIS,469.85,True
+2026-01-11,bb-5,Saus Bolognese,Bahan Baku,gram,469.85,0.0,65.33,404.52,500.0,106.28,3.81,SEDANG,SINTETIS,404.52,True
+2026-01-12,bb-5,Saus Bolognese,Bahan Baku,gram,404.52,0.0,76.21,328.31,500.0,112.62,2.92,TINGGI,SINTETIS,328.31,True
+2026-01-13,bb-5,Saus Bolognese,Bahan Baku,gram,328.31,750.0,132.14,946.17,500.0,111.29,8.5,RENDAH,SINTETIS,946.17,True
+2026-01-14,bb-5,Saus Bolognese,Bahan Baku,gram,946.17,0.0,68.03,878.14,500.0,109.39,8.03,RENDAH,SINTETIS,878.14,True
+2026-01-15,bb-5,Saus Bolognese,Bahan Baku,gram,878.14,0.0,50.34,827.8,500.0,95.72,8.65,RENDAH,SINTETIS,827.8,True
+2026-01-16,bb-5,Saus Bolognese,Bahan Baku,gram,827.8,0.0,96.82,730.98,500.0,88.75,8.24,RENDAH,SINTETIS,730.98,True
+2026-01-17,bb-5,Saus Bolognese,Bahan Baku,gram,730.98,0.0,142.34,588.64,500.0,90.17,6.53,SEDANG,SINTETIS,588.64,True
+2026-01-18,bb-5,Saus Bolognese,Bahan Baku,gram,588.64,0.0,113.52,475.12,500.0,97.06,4.9,SEDANG,SINTETIS,475.12,True
+2026-01-19,bb-5,Saus Bolognese,Bahan Baku,gram,475.12,0.0,98.41,376.71,500.0,100.23,3.76,SEDANG,SINTETIS,376.71,True
+2026-01-20,bb-5,Saus Bolognese,Bahan Baku,gram,376.71,0.0,41.66,335.05,500.0,87.3,3.84,SEDANG,SINTETIS,335.05,True
+2026-01-21,bb-5,Saus Bolognese,Bahan Baku,gram,335.05,750.0,103.8,981.25,500.0,92.41,10.62,RENDAH,SINTETIS,981.25,True
+2026-01-22,bb-5,Saus Bolognese,Bahan Baku,gram,981.25,0.0,148.81,832.44,500.0,106.48,7.82,RENDAH,SINTETIS,832.44,True
+2026-01-23,bb-5,Saus Bolognese,Bahan Baku,gram,832.44,0.0,46.81,785.63,500.0,99.34,7.91,RENDAH,SINTETIS,785.63,True
+2026-01-24,bb-5,Saus Bolognese,Bahan Baku,gram,785.63,0.0,92.2,693.43,500.0,92.17,7.52,RENDAH,SINTETIS,693.43,True
+2026-01-25,bb-5,Saus Bolognese,Bahan Baku,gram,693.43,0.0,135.28,558.15,500.0,95.28,5.86,SEDANG,SINTETIS,558.15,True
+2026-01-26,bb-5,Saus Bolognese,Bahan Baku,gram,558.15,0.0,118.89,439.26,500.0,98.21,4.47,SEDANG,SINTETIS,439.26,True
+2026-01-27,bb-5,Saus Bolognese,Bahan Baku,gram,439.26,0.0,113.64,325.62,500.0,108.49,3.0,SEDANG,SINTETIS,325.62,True
+2026-01-28,bb-5,Saus Bolognese,Bahan Baku,gram,325.62,750.0,114.3,961.32,500.0,109.99,8.74,RENDAH,SINTETIS,961.32,True
+2026-01-29,bb-5,Saus Bolognese,Bahan Baku,gram,961.32,0.0,73.14,888.18,500.0,99.18,8.96,RENDAH,SINTETIS,888.18,True
+2026-01-30,bb-5,Saus Bolognese,Bahan Baku,gram,888.18,0.0,65.23,822.95,500.0,101.81,8.08,RENDAH,SINTETIS,822.95,True
+2026-01-31,bb-5,Saus Bolognese,Bahan Baku,gram,822.95,0.0,127.12,695.83,500.0,106.8,6.52,SEDANG,SINTETIS,695.83,True
+2026-02-01,bb-5,Saus Bolognese,Bahan Baku,gram,695.83,0.0,127.21,568.62,500.0,105.65,5.38,SEDANG,SINTETIS,568.62,True
+2026-02-02,bb-5,Saus Bolognese,Bahan Baku,gram,568.62,0.0,134.05,434.57,500.0,107.81,4.03,SEDANG,SINTETIS,434.57,True
+2026-02-03,bb-5,Saus Bolognese,Bahan Baku,gram,434.57,0.0,139.59,294.98,500.0,111.52,2.65,TINGGI,SINTETIS,294.98,True
+2026-02-04,bb-5,Saus Bolognese,Bahan Baku,gram,294.98,750.0,91.36,953.62,500.0,108.24,8.81,RENDAH,SINTETIS,953.62,True
+2026-02-05,bb-5,Saus Bolognese,Bahan Baku,gram,953.62,0.0,90.18,863.44,500.0,110.68,7.8,RENDAH,SINTETIS,863.44,True
+2026-02-06,bb-5,Saus Bolognese,Bahan Baku,gram,863.44,0.0,125.8,737.64,500.0,119.33,6.18,SEDANG,SINTETIS,737.64,True
+2026-02-07,bb-5,Saus Bolognese,Bahan Baku,gram,737.64,0.0,108.0,629.64,500.0,116.6,5.4,SEDANG,SINTETIS,629.64,True
+2026-02-08,bb-5,Saus Bolognese,Bahan Baku,gram,629.64,0.0,114.24,515.4,500.0,114.75,4.49,SEDANG,SINTETIS,515.4,True
+2026-02-09,bb-5,Saus Bolognese,Bahan Baku,gram,515.4,0.0,125.5,389.9,500.0,113.52,3.43,SEDANG,SINTETIS,389.9,True
+2026-02-10,bb-5,Saus Bolognese,Bahan Baku,gram,389.9,0.0,136.8,253.1,500.0,113.13,2.24,TINGGI,SINTETIS,253.1,True
+2026-02-11,bb-5,Saus Bolognese,Bahan Baku,gram,253.1,750.0,70.56,932.54,500.0,110.15,8.47,RENDAH,SINTETIS,932.54,True
+2026-02-12,bb-5,Saus Bolognese,Bahan Baku,gram,932.54,0.0,75.07,857.47,500.0,108.0,7.94,RENDAH,SINTETIS,857.47,True
+2026-02-13,bb-5,Saus Bolognese,Bahan Baku,gram,857.47,0.0,41.28,816.19,500.0,95.92,8.51,RENDAH,SINTETIS,816.19,True
+2026-02-14,bb-5,Saus Bolognese,Bahan Baku,gram,816.19,0.0,99.39,716.8,500.0,94.69,7.57,RENDAH,SINTETIS,716.8,True
+2026-02-15,bb-5,Saus Bolognese,Bahan Baku,gram,716.8,0.0,34.31,682.49,500.0,83.27,8.2,RENDAH,SINTETIS,682.49,True
+2026-02-16,bb-5,Saus Bolognese,Bahan Baku,gram,682.49,0.0,85.87,596.62,500.0,77.61,7.69,RENDAH,SINTETIS,596.62,True
+2026-02-17,bb-5,Saus Bolognese,Bahan Baku,gram,596.62,0.0,95.12,501.5,500.0,71.66,7.0,SEDANG,SINTETIS,501.5,True
+2026-02-18,bb-5,Saus Bolognese,Bahan Baku,gram,501.5,0.0,64.38,437.12,500.0,70.77,6.18,SEDANG,SINTETIS,437.12,True
+2026-02-19,bb-5,Saus Bolognese,Bahan Baku,gram,437.12,0.0,100.9,336.22,500.0,74.46,4.52,SEDANG,SINTETIS,336.22,True
+2026-02-20,bb-5,Saus Bolognese,Bahan Baku,gram,336.22,750.0,33.66,1052.56,500.0,73.38,14.34,RENDAH,SINTETIS,1052.56,True
+2026-02-21,bb-5,Saus Bolognese,Bahan Baku,gram,1052.56,0.0,34.48,1018.08,500.0,64.1,15.88,RENDAH,SINTETIS,1018.08,True
+2026-02-22,bb-5,Saus Bolognese,Bahan Baku,gram,1018.08,0.0,128.71,889.37,500.0,77.59,11.46,RENDAH,SINTETIS,889.37,True
+2026-02-23,bb-5,Saus Bolognese,Bahan Baku,gram,889.37,0.0,73.22,816.15,500.0,75.78,10.77,RENDAH,SINTETIS,816.15,True
+2026-02-24,bb-5,Saus Bolognese,Bahan Baku,gram,816.15,0.0,45.25,770.9,500.0,68.66,11.23,RENDAH,SINTETIS,770.9,True
+2026-02-25,bb-5,Saus Bolognese,Bahan Baku,gram,770.9,0.0,92.67,678.23,500.0,72.7,9.33,RENDAH,SINTETIS,678.23,True
+2026-02-26,bb-5,Saus Bolognese,Bahan Baku,gram,678.23,0.0,122.4,555.83,500.0,75.77,7.34,RENDAH,SINTETIS,555.83,True
+2026-02-27,bb-5,Saus Bolognese,Bahan Baku,gram,555.83,0.0,55.9,499.93,500.0,78.95,6.33,SEDANG,SINTETIS,499.93,True
+2026-02-28,bb-5,Saus Bolognese,Bahan Baku,gram,499.93,0.0,104.75,395.18,500.0,88.99,4.44,SEDANG,SINTETIS,395.18,True
+2026-03-01,bb-5,Saus Bolognese,Bahan Baku,gram,395.18,0.0,40.24,354.94,500.0,76.35,4.65,SEDANG,SINTETIS,354.94,True
+2026-01-01,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,35.0,0.0,1.45,33.55,20.0,1.45,23.14,RENDAH,SINTETIS,33.55,True
+2026-01-02,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,33.55,0.0,3.75,29.8,20.0,2.6,11.46,RENDAH,SINTETIS,29.8,True
+2026-01-03,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,29.8,0.0,3.8,26.0,20.0,3.0,8.67,RENDAH,SINTETIS,26.0,True
+2026-01-04,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,26.0,0.0,4.26,21.74,20.0,3.32,6.56,SEDANG,SINTETIS,21.74,True
+2026-01-05,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,21.74,0.0,4.69,17.05,20.0,3.59,4.75,SEDANG,SINTETIS,17.05,True
+2026-01-06,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,17.05,0.0,5.88,11.17,20.0,3.97,2.81,TINGGI,SINTETIS,11.17,True
+2026-01-07,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,11.17,30.0,3.68,37.49,20.0,3.93,9.54,RENDAH,SINTETIS,37.49,True
+2026-01-08,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,37.49,0.0,2.75,34.74,20.0,4.12,8.44,RENDAH,SINTETIS,34.74,True
+2026-01-09,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,34.74,0.0,5.02,29.72,20.0,4.3,6.92,SEDANG,SINTETIS,29.72,True
+2026-01-10,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,29.72,0.0,2.5,27.22,20.0,4.11,6.62,SEDANG,SINTETIS,27.22,True
+2026-01-11,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,27.22,0.0,3.31,23.91,20.0,3.98,6.01,SEDANG,SINTETIS,23.91,True
+2026-01-12,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,23.91,0.0,1.58,22.33,20.0,3.53,6.32,SEDANG,SINTETIS,22.33,True
+2026-01-13,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,22.33,0.0,1.32,21.01,20.0,2.88,7.3,RENDAH,SINTETIS,21.01,True
+2026-01-14,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,21.01,0.0,5.82,15.19,20.0,3.19,4.77,SEDANG,SINTETIS,15.19,True
+2026-01-15,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,15.19,0.0,5.21,9.98,20.0,3.54,2.82,TINGGI,SINTETIS,9.98,True
+2026-01-16,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,9.98,30.0,4.54,35.44,20.0,3.47,10.22,RENDAH,SINTETIS,35.44,True
+2026-01-17,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,35.44,0.0,3.16,32.28,20.0,3.56,9.06,RENDAH,SINTETIS,32.28,True
+2026-01-18,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,32.28,0.0,2.03,30.25,20.0,3.38,8.95,RENDAH,SINTETIS,30.25,True
+2026-01-19,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,30.25,0.0,1.95,28.3,20.0,3.43,8.24,RENDAH,SINTETIS,28.3,True
+2026-01-20,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,28.3,0.0,2.4,25.9,20.0,3.59,7.22,RENDAH,SINTETIS,25.9,True
+2026-01-21,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,25.9,0.0,3.84,22.06,20.0,3.3,6.68,SEDANG,SINTETIS,22.06,True
+2026-01-22,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,22.06,0.0,4.63,17.43,20.0,3.22,5.41,SEDANG,SINTETIS,17.43,True
+2026-01-23,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,17.43,0.0,4.37,13.06,20.0,3.2,4.08,SEDANG,SINTETIS,13.06,True
+2026-01-24,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,13.06,30.0,2.54,40.52,20.0,3.11,13.03,RENDAH,SINTETIS,40.52,True
+2026-01-25,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,40.52,0.0,5.78,34.74,20.0,3.64,9.53,RENDAH,SINTETIS,34.74,True
+2026-01-26,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,34.74,0.0,4.74,30.0,20.0,4.04,7.42,RENDAH,SINTETIS,30.0,True
+2026-01-27,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,30.0,0.0,3.86,26.14,20.0,4.25,6.15,SEDANG,SINTETIS,26.14,True
+2026-01-28,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,26.14,0.0,4.14,22.0,20.0,4.29,5.12,SEDANG,SINTETIS,22.0,True
+2026-01-29,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,22.0,0.0,3.21,18.79,20.0,4.09,4.59,SEDANG,SINTETIS,18.79,True
+2026-01-30,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,18.79,0.0,2.39,16.4,20.0,3.81,4.31,SEDANG,SINTETIS,16.4,True
+2026-01-31,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,16.4,0.0,2.91,13.49,20.0,3.86,3.49,SEDANG,SINTETIS,13.49,True
+2026-02-01,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,13.49,30.0,4.84,38.65,20.0,3.73,10.37,RENDAH,SINTETIS,38.65,True
+2026-02-02,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,38.65,0.0,1.27,37.38,20.0,3.23,11.57,RENDAH,SINTETIS,37.38,True
+2026-02-03,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,37.38,0.0,1.76,35.62,20.0,2.93,12.15,RENDAH,SINTETIS,35.62,True
+2026-02-04,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,35.62,0.0,1.42,34.2,20.0,2.54,13.45,RENDAH,SINTETIS,34.2,True
+2026-02-05,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,34.2,0.0,1.4,32.8,20.0,2.28,14.36,RENDAH,SINTETIS,32.8,True
+2026-02-06,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,32.8,0.0,5.31,27.49,20.0,2.7,10.18,RENDAH,SINTETIS,27.49,True
+2026-02-07,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,27.49,0.0,4.58,22.91,20.0,2.94,7.79,RENDAH,SINTETIS,22.91,True
+2026-02-08,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,22.91,0.0,3.48,19.43,20.0,2.75,7.08,RENDAH,SINTETIS,19.43,True
+2026-02-09,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,19.43,0.0,1.67,17.76,20.0,2.8,6.34,SEDANG,SINTETIS,17.76,True
+2026-02-10,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,17.76,0.0,3.56,14.2,20.0,3.06,4.64,SEDANG,SINTETIS,14.2,True
+2026-02-11,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,14.2,0.0,3.47,10.73,20.0,3.35,3.2,SEDANG,SINTETIS,10.73,True
+2026-02-12,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,10.73,30.0,2.03,38.7,20.0,3.44,11.24,RENDAH,SINTETIS,38.7,True
+2026-02-13,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,38.7,0.0,3.28,35.42,20.0,3.15,11.23,RENDAH,SINTETIS,35.42,True
+2026-02-14,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,35.42,0.0,3.11,32.31,20.0,2.94,10.98,RENDAH,SINTETIS,32.31,True
+2026-02-15,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,32.31,0.0,4.16,28.15,20.0,3.04,9.26,RENDAH,SINTETIS,28.15,True
+2026-02-16,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,28.15,0.0,4.25,23.9,20.0,3.41,7.01,RENDAH,SINTETIS,23.9,True
+2026-02-17,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,23.9,0.0,1.42,22.48,20.0,3.1,7.24,RENDAH,SINTETIS,22.48,True
+2026-02-18,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,22.48,0.0,3.0,19.48,20.0,3.04,6.42,SEDANG,SINTETIS,19.48,True
+2026-02-19,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,19.48,0.0,4.2,15.28,20.0,3.35,4.57,SEDANG,SINTETIS,15.28,True
+2026-02-20,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,15.28,0.0,3.62,11.66,20.0,3.39,3.44,SEDANG,SINTETIS,11.66,True
+2026-02-21,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,11.66,30.0,5.31,36.35,20.0,3.71,9.8,RENDAH,SINTETIS,36.35,True
+2026-02-22,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,36.35,0.0,4.36,31.99,20.0,3.74,8.56,RENDAH,SINTETIS,31.99,True
+2026-02-23,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,31.99,0.0,1.98,30.01,20.0,3.41,8.79,RENDAH,SINTETIS,30.01,True
+2026-02-24,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,30.01,0.0,1.54,28.47,20.0,3.43,8.3,RENDAH,SINTETIS,28.47,True
+2026-02-25,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,28.47,0.0,4.28,24.19,20.0,3.61,6.7,SEDANG,SINTETIS,24.19,True
+2026-02-26,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,24.19,0.0,1.33,22.86,20.0,3.2,7.14,RENDAH,SINTETIS,22.86,True
+2026-02-27,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,22.86,0.0,4.01,18.85,20.0,3.26,5.78,SEDANG,SINTETIS,18.85,True
+2026-02-28,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,18.85,0.0,5.71,13.14,20.0,3.32,3.96,SEDANG,SINTETIS,13.14,True
+2026-03-01,bb-6,Nori / Rumput Laut,Bahan Baku,lembar,13.14,30.0,3.96,39.18,20.0,3.26,12.02,RENDAH,SINTETIS,39.18,True
+2026-01-01,bb-7,Keju Topping,Bahan Baku,pack,5.0,0.0,0.77,4.23,4.0,0.77,5.49,SEDANG,SINTETIS,4.23,True
+2026-01-02,bb-7,Keju Topping,Bahan Baku,pack,4.23,0.0,1.07,3.16,4.0,0.92,3.43,SEDANG,SINTETIS,3.16,True
+2026-01-03,bb-7,Keju Topping,Bahan Baku,pack,3.16,0.0,0.85,2.31,4.0,0.9,2.58,TINGGI,SINTETIS,2.31,True
+2026-01-04,bb-7,Keju Topping,Bahan Baku,pack,2.31,6.0,0.95,7.36,4.0,0.91,8.09,RENDAH,SINTETIS,7.36,True
+2026-01-05,bb-7,Keju Topping,Bahan Baku,pack,7.36,0.0,1.43,5.93,4.0,1.01,5.85,SEDANG,SINTETIS,5.93,True
+2026-01-06,bb-7,Keju Topping,Bahan Baku,pack,5.93,0.0,0.76,5.17,4.0,0.97,5.32,SEDANG,SINTETIS,5.17,True
+2026-01-07,bb-7,Keju Topping,Bahan Baku,pack,5.17,0.0,1.45,3.72,4.0,1.04,3.58,SEDANG,SINTETIS,3.72,True
+2026-01-08,bb-7,Keju Topping,Bahan Baku,pack,3.72,0.0,1.39,2.33,4.0,1.13,2.06,TINGGI,SINTETIS,2.33,True
+2026-01-09,bb-7,Keju Topping,Bahan Baku,pack,2.33,6.0,0.53,7.8,4.0,1.05,7.42,RENDAH,SINTETIS,7.8,True
+2026-01-10,bb-7,Keju Topping,Bahan Baku,pack,7.8,0.0,0.38,7.42,4.0,0.98,7.54,RENDAH,SINTETIS,7.42,True
+2026-01-11,bb-7,Keju Topping,Bahan Baku,pack,7.42,0.0,0.42,7.0,4.0,0.91,7.7,RENDAH,SINTETIS,7.0,True
+2026-01-12,bb-7,Keju Topping,Bahan Baku,pack,7.0,0.0,0.32,6.68,4.0,0.75,8.91,RENDAH,SINTETIS,6.68,True
+2026-01-13,bb-7,Keju Topping,Bahan Baku,pack,6.68,0.0,0.41,6.27,4.0,0.7,8.96,RENDAH,SINTETIS,6.27,True
+2026-01-14,bb-7,Keju Topping,Bahan Baku,pack,6.27,0.0,1.12,5.15,4.0,0.65,7.89,RENDAH,SINTETIS,5.15,True
+2026-01-15,bb-7,Keju Topping,Bahan Baku,pack,5.15,0.0,0.39,4.76,4.0,0.51,9.33,RENDAH,SINTETIS,4.76,True
+2026-01-16,bb-7,Keju Topping,Bahan Baku,pack,4.76,0.0,0.68,4.08,4.0,0.53,7.68,RENDAH,SINTETIS,4.08,True
+2026-01-17,bb-7,Keju Topping,Bahan Baku,pack,4.08,0.0,1.31,2.77,4.0,0.66,4.17,SEDANG,SINTETIS,2.77,True
+2026-01-18,bb-7,Keju Topping,Bahan Baku,pack,2.77,6.0,0.33,8.44,4.0,0.65,12.96,RENDAH,SINTETIS,8.44,True
+2026-01-19,bb-7,Keju Topping,Bahan Baku,pack,8.44,0.0,1.28,7.16,4.0,0.79,9.08,RENDAH,SINTETIS,7.16,True
+2026-01-20,bb-7,Keju Topping,Bahan Baku,pack,7.16,0.0,0.64,6.52,4.0,0.82,7.94,RENDAH,SINTETIS,6.52,True
+2026-01-21,bb-7,Keju Topping,Bahan Baku,pack,6.52,0.0,0.44,6.08,4.0,0.72,8.39,RENDAH,SINTETIS,6.08,True
+2026-01-22,bb-7,Keju Topping,Bahan Baku,pack,6.08,0.0,1.14,4.94,4.0,0.83,5.94,SEDANG,SINTETIS,4.94,True
+2026-01-23,bb-7,Keju Topping,Bahan Baku,pack,4.94,0.0,1.05,3.89,4.0,0.88,4.4,SEDANG,SINTETIS,3.89,True
+2026-01-24,bb-7,Keju Topping,Bahan Baku,pack,3.89,0.0,1.35,2.54,4.0,0.89,2.85,TINGGI,SINTETIS,2.54,True
+2026-01-25,bb-7,Keju Topping,Bahan Baku,pack,2.54,6.0,1.18,7.36,4.0,1.01,7.28,RENDAH,SINTETIS,7.36,True
+2026-01-26,bb-7,Keju Topping,Bahan Baku,pack,7.36,0.0,1.26,6.1,4.0,1.01,6.05,SEDANG,SINTETIS,6.1,True
+2026-01-27,bb-7,Keju Topping,Bahan Baku,pack,6.1,0.0,0.64,5.46,4.0,1.01,5.41,SEDANG,SINTETIS,5.46,True
+2026-01-28,bb-7,Keju Topping,Bahan Baku,pack,5.46,0.0,0.51,4.95,4.0,1.02,4.86,SEDANG,SINTETIS,4.95,True
+2026-01-29,bb-7,Keju Topping,Bahan Baku,pack,4.95,0.0,1.2,3.75,4.0,1.03,3.65,SEDANG,SINTETIS,3.75,True
+2026-01-30,bb-7,Keju Topping,Bahan Baku,pack,3.75,0.0,1.27,2.48,4.0,1.06,2.34,TINGGI,SINTETIS,2.48,True
+2026-01-31,bb-7,Keju Topping,Bahan Baku,pack,2.48,6.0,1.49,6.99,4.0,1.08,6.48,SEDANG,SINTETIS,6.99,True
+2026-02-01,bb-7,Keju Topping,Bahan Baku,pack,6.99,0.0,0.8,6.19,4.0,1.02,6.04,SEDANG,SINTETIS,6.19,True
+2026-02-02,bb-7,Keju Topping,Bahan Baku,pack,6.19,0.0,0.75,5.44,4.0,0.95,5.72,SEDANG,SINTETIS,5.44,True
+2026-02-03,bb-7,Keju Topping,Bahan Baku,pack,5.44,0.0,1.23,4.21,4.0,1.04,4.06,SEDANG,SINTETIS,4.21,True
+2026-02-04,bb-7,Keju Topping,Bahan Baku,pack,4.21,0.0,0.71,3.5,4.0,1.06,3.29,SEDANG,SINTETIS,3.5,True
+2026-02-05,bb-7,Keju Topping,Bahan Baku,pack,3.5,0.0,1.42,2.08,4.0,1.1,1.9,TINGGI,SINTETIS,2.08,True
+2026-02-06,bb-7,Keju Topping,Bahan Baku,pack,2.08,6.0,1.33,6.75,4.0,1.1,6.11,SEDANG,SINTETIS,6.75,True
+2026-02-07,bb-7,Keju Topping,Bahan Baku,pack,6.75,0.0,0.81,5.94,4.0,1.01,5.9,SEDANG,SINTETIS,5.94,True
+2026-02-08,bb-7,Keju Topping,Bahan Baku,pack,5.94,0.0,1.2,4.74,4.0,1.06,4.45,SEDANG,SINTETIS,4.74,True
+2026-02-09,bb-7,Keju Topping,Bahan Baku,pack,4.74,0.0,1.21,3.53,4.0,1.13,3.12,SEDANG,SINTETIS,3.53,True
+2026-02-10,bb-7,Keju Topping,Bahan Baku,pack,3.53,0.0,0.42,3.11,4.0,1.01,3.07,SEDANG,SINTETIS,3.11,True
+2026-02-11,bb-7,Keju Topping,Bahan Baku,pack,3.11,0.0,1.38,1.73,4.0,1.11,1.56,TINGGI,SINTETIS,1.73,True
+2026-02-12,bb-7,Keju Topping,Bahan Baku,pack,1.73,6.0,0.91,6.82,4.0,1.04,6.58,SEDANG,SINTETIS,6.82,True
+2026-02-13,bb-7,Keju Topping,Bahan Baku,pack,6.82,0.0,1.29,5.53,4.0,1.03,5.36,SEDANG,SINTETIS,5.53,True
+2026-02-14,bb-7,Keju Topping,Bahan Baku,pack,5.53,0.0,0.68,4.85,4.0,1.01,4.79,SEDANG,SINTETIS,4.85,True
+2026-02-15,bb-7,Keju Topping,Bahan Baku,pack,4.85,0.0,1.37,3.48,4.0,1.04,3.36,SEDANG,SINTETIS,3.48,True
+2026-02-16,bb-7,Keju Topping,Bahan Baku,pack,3.48,0.0,0.77,2.71,4.0,0.97,2.78,TINGGI,SINTETIS,2.71,True
+2026-02-17,bb-7,Keju Topping,Bahan Baku,pack,2.71,6.0,0.31,8.4,4.0,0.96,8.76,RENDAH,SINTETIS,8.4,True
+2026-02-18,bb-7,Keju Topping,Bahan Baku,pack,8.4,0.0,1.39,7.01,4.0,0.96,7.3,RENDAH,SINTETIS,7.01,True
+2026-02-19,bb-7,Keju Topping,Bahan Baku,pack,7.01,0.0,0.41,6.6,4.0,0.89,7.43,RENDAH,SINTETIS,6.6,True
+2026-02-20,bb-7,Keju Topping,Bahan Baku,pack,6.6,0.0,0.68,5.92,4.0,0.8,7.39,RENDAH,SINTETIS,5.92,True
+2026-02-21,bb-7,Keju Topping,Bahan Baku,pack,5.92,0.0,1.44,4.48,4.0,0.91,4.92,SEDANG,SINTETIS,4.48,True
+2026-02-22,bb-7,Keju Topping,Bahan Baku,pack,4.48,0.0,1.44,3.04,4.0,0.92,3.3,SEDANG,SINTETIS,3.04,True
+2026-02-23,bb-7,Keju Topping,Bahan Baku,pack,3.04,0.0,0.99,2.05,4.0,0.95,2.15,TINGGI,SINTETIS,2.05,True
+2026-02-24,bb-7,Keju Topping,Bahan Baku,pack,2.05,6.0,1.06,6.99,4.0,1.06,6.6,SEDANG,SINTETIS,6.99,True
+2026-02-25,bb-7,Keju Topping,Bahan Baku,pack,6.99,0.0,0.84,6.15,4.0,0.98,6.28,SEDANG,SINTETIS,6.15,True
+2026-02-26,bb-7,Keju Topping,Bahan Baku,pack,6.15,0.0,0.65,5.5,4.0,1.01,5.42,SEDANG,SINTETIS,5.5,True
+2026-02-27,bb-7,Keju Topping,Bahan Baku,pack,5.5,0.0,0.69,4.81,4.0,1.02,4.74,SEDANG,SINTETIS,4.81,True
+2026-02-28,bb-7,Keju Topping,Bahan Baku,pack,4.81,0.0,1.11,3.7,4.0,0.97,3.82,SEDANG,SINTETIS,3.7,True
+2026-03-01,bb-7,Keju Topping,Bahan Baku,pack,3.7,0.0,1.2,2.5,4.0,0.93,2.68,TINGGI,SINTETIS,2.5,True
+2026-01-01,bb-8,Chili Oil,Bahan Baku,gram,800.0,0.0,99.99,700.01,400.0,99.99,7.0,RENDAH,SINTETIS,700.01,True
+2026-01-02,bb-8,Chili Oil,Bahan Baku,gram,700.01,0.0,99.8,600.21,400.0,99.9,6.01,SEDANG,SINTETIS,600.21,True
+2026-01-03,bb-8,Chili Oil,Bahan Baku,gram,600.21,0.0,32.76,567.45,400.0,77.52,7.32,RENDAH,SINTETIS,567.45,True
+2026-01-04,bb-8,Chili Oil,Bahan Baku,gram,567.45,0.0,71.46,495.99,400.0,76.0,6.53,SEDANG,SINTETIS,495.99,True
+2026-01-05,bb-8,Chili Oil,Bahan Baku,gram,495.99,0.0,29.53,466.46,400.0,66.71,6.99,SEDANG,SINTETIS,466.46,True
+2026-01-06,bb-8,Chili Oil,Bahan Baku,gram,466.46,0.0,76.75,389.71,400.0,68.38,5.7,SEDANG,SINTETIS,389.71,True
+2026-01-07,bb-8,Chili Oil,Bahan Baku,gram,389.71,0.0,66.39,323.32,400.0,68.1,4.75,SEDANG,SINTETIS,323.32,True
+2026-01-08,bb-8,Chili Oil,Bahan Baku,gram,323.32,0.0,109.22,214.1,400.0,69.42,3.08,SEDANG,SINTETIS,214.1,True
+2026-01-09,bb-8,Chili Oil,Bahan Baku,gram,214.1,600.0,57.69,756.41,400.0,63.4,11.93,RENDAH,SINTETIS,756.41,True
+2026-01-10,bb-8,Chili Oil,Bahan Baku,gram,756.41,0.0,35.24,721.17,400.0,63.75,11.31,RENDAH,SINTETIS,721.17,True
+2026-01-11,bb-8,Chili Oil,Bahan Baku,gram,721.17,0.0,37.73,683.44,400.0,58.94,11.6,RENDAH,SINTETIS,683.44,True
+2026-01-12,bb-8,Chili Oil,Bahan Baku,gram,683.44,0.0,97.11,586.33,400.0,68.59,8.55,RENDAH,SINTETIS,586.33,True
+2026-01-13,bb-8,Chili Oil,Bahan Baku,gram,586.33,0.0,83.35,502.98,400.0,69.53,7.23,RENDAH,SINTETIS,502.98,True
+2026-01-14,bb-8,Chili Oil,Bahan Baku,gram,502.98,0.0,33.71,469.27,400.0,64.86,7.23,RENDAH,SINTETIS,469.27,True
+2026-01-15,bb-8,Chili Oil,Bahan Baku,gram,469.27,0.0,32.07,437.2,400.0,53.84,8.12,RENDAH,SINTETIS,437.2,True
+2026-01-16,bb-8,Chili Oil,Bahan Baku,gram,437.2,0.0,91.29,345.91,400.0,58.64,5.9,SEDANG,SINTETIS,345.91,True
+2026-01-17,bb-8,Chili Oil,Bahan Baku,gram,345.91,0.0,30.99,314.92,400.0,58.04,5.43,SEDANG,SINTETIS,314.92,True
+2026-01-18,bb-8,Chili Oil,Bahan Baku,gram,314.92,0.0,102.9,212.02,400.0,67.35,3.15,SEDANG,SINTETIS,212.02,True
+2026-01-19,bb-8,Chili Oil,Bahan Baku,gram,212.02,600.0,91.8,720.22,400.0,66.59,10.82,RENDAH,SINTETIS,720.22,True
+2026-01-20,bb-8,Chili Oil,Bahan Baku,gram,720.22,0.0,31.81,688.41,400.0,59.22,11.62,RENDAH,SINTETIS,688.41,True
+2026-01-21,bb-8,Chili Oil,Bahan Baku,gram,688.41,0.0,32.14,656.27,400.0,59.0,11.12,RENDAH,SINTETIS,656.27,True
+2026-01-22,bb-8,Chili Oil,Bahan Baku,gram,656.27,0.0,118.72,537.55,400.0,71.38,7.53,RENDAH,SINTETIS,537.55,True
+2026-01-23,bb-8,Chili Oil,Bahan Baku,gram,537.55,0.0,59.93,477.62,400.0,66.9,7.14,RENDAH,SINTETIS,477.62,True
+2026-01-24,bb-8,Chili Oil,Bahan Baku,gram,477.62,0.0,59.58,418.04,400.0,70.98,5.89,SEDANG,SINTETIS,418.04,True
+2026-01-25,bb-8,Chili Oil,Bahan Baku,gram,418.04,0.0,102.03,316.01,400.0,70.86,4.46,SEDANG,SINTETIS,316.01,True
+2026-01-26,bb-8,Chili Oil,Bahan Baku,gram,316.01,0.0,114.94,201.07,400.0,74.16,2.71,TINGGI,SINTETIS,201.07,True
+2026-01-27,bb-8,Chili Oil,Bahan Baku,gram,201.07,600.0,118.66,682.41,400.0,86.57,7.88,RENDAH,SINTETIS,682.41,True
+2026-01-28,bb-8,Chili Oil,Bahan Baku,gram,682.41,0.0,96.32,586.09,400.0,95.74,6.12,SEDANG,SINTETIS,586.09,True
+2026-01-29,bb-8,Chili Oil,Bahan Baku,gram,586.09,0.0,60.12,525.97,400.0,87.37,6.02,SEDANG,SINTETIS,525.97,True
+2026-01-30,bb-8,Chili Oil,Bahan Baku,gram,525.97,0.0,32.02,493.95,400.0,83.38,5.92,SEDANG,SINTETIS,493.95,True
+2026-01-31,bb-8,Chili Oil,Bahan Baku,gram,493.95,0.0,98.61,395.34,400.0,88.96,4.44,SEDANG,SINTETIS,395.34,True
+2026-02-01,bb-8,Chili Oil,Bahan Baku,gram,395.34,0.0,77.61,317.73,400.0,85.47,3.72,SEDANG,SINTETIS,317.73,True
+2026-02-02,bb-8,Chili Oil,Bahan Baku,gram,317.73,0.0,64.73,253.0,400.0,78.3,3.23,SEDANG,SINTETIS,253.0,True
+2026-02-03,bb-8,Chili Oil,Bahan Baku,gram,253.0,600.0,111.01,741.99,400.0,77.2,9.61,RENDAH,SINTETIS,741.99,True
+2026-02-04,bb-8,Chili Oil,Bahan Baku,gram,741.99,0.0,34.67,707.32,400.0,68.4,10.34,RENDAH,SINTETIS,707.32,True
+2026-02-05,bb-8,Chili Oil,Bahan Baku,gram,707.32,0.0,71.29,636.03,400.0,69.99,9.09,RENDAH,SINTETIS,636.03,True
+2026-02-06,bb-8,Chili Oil,Bahan Baku,gram,636.03,0.0,25.09,610.94,400.0,69.0,8.85,RENDAH,SINTETIS,610.94,True
+2026-02-07,bb-8,Chili Oil,Bahan Baku,gram,610.94,0.0,68.99,541.95,400.0,64.77,8.37,RENDAH,SINTETIS,541.95,True
+2026-02-08,bb-8,Chili Oil,Bahan Baku,gram,541.95,0.0,29.41,512.54,400.0,57.88,8.85,RENDAH,SINTETIS,512.54,True
+2026-02-09,bb-8,Chili Oil,Bahan Baku,gram,512.54,0.0,35.41,477.13,400.0,53.7,8.89,RENDAH,SINTETIS,477.13,True
+2026-02-10,bb-8,Chili Oil,Bahan Baku,gram,477.13,0.0,35.28,441.85,400.0,42.88,10.31,RENDAH,SINTETIS,441.85,True
+2026-02-11,bb-8,Chili Oil,Bahan Baku,gram,441.85,0.0,86.32,355.53,400.0,50.26,7.07,RENDAH,SINTETIS,355.53,True
+2026-02-12,bb-8,Chili Oil,Bahan Baku,gram,355.53,0.0,95.62,259.91,400.0,53.73,4.84,SEDANG,SINTETIS,259.91,True
+2026-02-13,bb-8,Chili Oil,Bahan Baku,gram,259.91,600.0,80.0,779.91,400.0,61.58,12.67,RENDAH,SINTETIS,779.91,True
+2026-02-14,bb-8,Chili Oil,Bahan Baku,gram,779.91,0.0,116.37,663.54,400.0,68.34,9.71,RENDAH,SINTETIS,663.54,True
+2026-02-15,bb-8,Chili Oil,Bahan Baku,gram,663.54,0.0,59.99,603.55,400.0,72.71,8.3,RENDAH,SINTETIS,603.55,True
+2026-02-16,bb-8,Chili Oil,Bahan Baku,gram,603.55,0.0,51.43,552.12,400.0,75.0,7.36,RENDAH,SINTETIS,552.12,True
+2026-02-17,bb-8,Chili Oil,Bahan Baku,gram,552.12,0.0,107.39,444.73,400.0,85.3,5.21,SEDANG,SINTETIS,444.73,True
+2026-02-18,bb-8,Chili Oil,Bahan Baku,gram,444.73,0.0,45.47,399.26,400.0,79.47,5.02,SEDANG,SINTETIS,399.26,True
+2026-02-19,bb-8,Chili Oil,Bahan Baku,gram,399.26,0.0,116.47,282.79,400.0,82.45,3.43,SEDANG,SINTETIS,282.79,True
+2026-02-20,bb-8,Chili Oil,Bahan Baku,gram,282.79,0.0,25.17,257.62,400.0,74.61,3.45,SEDANG,SINTETIS,257.62,True
+2026-02-21,bb-8,Chili Oil,Bahan Baku,gram,257.62,600.0,117.11,740.51,400.0,74.72,9.91,RENDAH,SINTETIS,740.51,True
+2026-02-22,bb-8,Chili Oil,Bahan Baku,gram,740.51,0.0,28.14,712.37,400.0,70.17,10.15,RENDAH,SINTETIS,712.37,True
+2026-02-23,bb-8,Chili Oil,Bahan Baku,gram,712.37,0.0,109.55,602.82,400.0,78.47,7.68,RENDAH,SINTETIS,602.82,True
+2026-02-24,bb-8,Chili Oil,Bahan Baku,gram,602.82,0.0,74.66,528.16,400.0,73.8,7.16,RENDAH,SINTETIS,528.16,True
+2026-02-25,bb-8,Chili Oil,Bahan Baku,gram,528.16,0.0,119.32,408.84,400.0,84.35,4.85,SEDANG,SINTETIS,408.84,True
+2026-02-26,bb-8,Chili Oil,Bahan Baku,gram,408.84,0.0,31.08,377.76,400.0,72.15,5.24,SEDANG,SINTETIS,377.76,True
+2026-02-27,bb-8,Chili Oil,Bahan Baku,gram,377.76,0.0,77.17,300.59,400.0,79.58,3.78,SEDANG,SINTETIS,300.59,True
+2026-02-28,bb-8,Chili Oil,Bahan Baku,gram,300.59,0.0,117.05,183.54,400.0,79.57,2.31,TINGGI,SINTETIS,183.54,True
+2026-03-01,bb-8,Chili Oil,Bahan Baku,gram,183.54,600.0,74.22,709.32,400.0,86.15,8.23,RENDAH,SINTETIS,709.32,True
+2026-01-01,bb-9,Minyak Goreng,Bahan Baku,tabung,5.0,0.0,1.06,3.94,2.0,1.06,3.72,SEDANG,SINTETIS,3.94,True
+2026-01-02,bb-9,Minyak Goreng,Bahan Baku,tabung,3.94,0.0,1.13,2.81,2.0,1.1,2.57,TINGGI,SINTETIS,2.81,True
+2026-01-03,bb-9,Minyak Goreng,Bahan Baku,tabung,2.81,0.0,0.85,1.96,2.0,1.01,1.93,TINGGI,SINTETIS,1.96,True
+2026-01-04,bb-9,Minyak Goreng,Bahan Baku,tabung,1.96,0.0,1.05,0.91,2.0,1.02,0.89,TINGGI,SINTETIS,0.91,True
+2026-01-05,bb-9,Minyak Goreng,Bahan Baku,tabung,0.91,3.0,1.0,2.91,2.0,1.02,2.86,TINGGI,SINTETIS,2.91,True
+2026-01-06,bb-9,Minyak Goreng,Bahan Baku,tabung,2.91,0.0,1.38,1.53,2.0,1.08,1.42,TINGGI,SINTETIS,1.53,True
+2026-01-07,bb-9,Minyak Goreng,Bahan Baku,tabung,1.53,0.0,0.35,1.18,2.0,0.97,1.21,TINGGI,SINTETIS,1.18,True
+2026-01-08,bb-9,Minyak Goreng,Bahan Baku,tabung,1.18,3.0,0.64,3.54,2.0,0.91,3.87,SEDANG,SINTETIS,3.54,True
+2026-01-09,bb-9,Minyak Goreng,Bahan Baku,tabung,3.54,0.0,1.44,2.1,2.0,0.96,2.19,TINGGI,SINTETIS,2.1,True
+2026-01-10,bb-9,Minyak Goreng,Bahan Baku,tabung,2.1,0.0,1.37,0.73,2.0,1.03,0.71,TINGGI,SINTETIS,0.73,True
+2026-01-11,bb-9,Minyak Goreng,Bahan Baku,tabung,0.73,3.0,0.85,2.88,2.0,1.0,2.87,TINGGI,SINTETIS,2.88,True
+2026-01-12,bb-9,Minyak Goreng,Bahan Baku,tabung,2.88,0.0,1.04,1.84,2.0,1.01,1.82,TINGGI,SINTETIS,1.84,True
+2026-01-13,bb-9,Minyak Goreng,Bahan Baku,tabung,1.84,0.0,0.63,1.21,2.0,0.9,1.34,TINGGI,SINTETIS,1.21,True
+2026-01-14,bb-9,Minyak Goreng,Bahan Baku,tabung,1.21,3.0,0.53,3.68,2.0,0.93,3.96,SEDANG,SINTETIS,3.68,True
+2026-01-15,bb-9,Minyak Goreng,Bahan Baku,tabung,3.68,0.0,0.86,2.82,2.0,0.96,2.94,TINGGI,SINTETIS,2.82,True
+2026-01-16,bb-9,Minyak Goreng,Bahan Baku,tabung,2.82,0.0,0.72,2.1,2.0,0.86,2.45,TINGGI,SINTETIS,2.1,True
+2026-01-17,bb-9,Minyak Goreng,Bahan Baku,tabung,2.1,0.0,1.0,1.1,2.0,0.8,1.37,TINGGI,SINTETIS,1.1,True
+2026-01-18,bb-9,Minyak Goreng,Bahan Baku,tabung,1.1,3.0,0.39,3.71,2.0,0.74,5.02,SEDANG,SINTETIS,3.71,True
+2026-01-19,bb-9,Minyak Goreng,Bahan Baku,tabung,3.71,0.0,1.47,2.24,2.0,0.8,2.8,TINGGI,SINTETIS,2.24,True
+2026-01-20,bb-9,Minyak Goreng,Bahan Baku,tabung,2.24,0.0,1.48,0.76,2.0,0.92,0.82,TINGGI,SINTETIS,0.76,True
+2026-01-21,bb-9,Minyak Goreng,Bahan Baku,tabung,0.76,3.0,1.14,2.62,2.0,1.01,2.6,TINGGI,SINTETIS,2.62,True
+2026-01-22,bb-9,Minyak Goreng,Bahan Baku,tabung,2.62,0.0,0.94,1.68,2.0,1.02,1.65,TINGGI,SINTETIS,1.68,True
+2026-01-23,bb-9,Minyak Goreng,Bahan Baku,tabung,1.68,0.0,0.67,1.01,2.0,1.01,1.0,TINGGI,SINTETIS,1.01,True
+2026-01-24,bb-9,Minyak Goreng,Bahan Baku,tabung,1.01,3.0,1.28,2.73,2.0,1.05,2.59,TINGGI,SINTETIS,2.73,True
+2026-01-25,bb-9,Minyak Goreng,Bahan Baku,tabung,2.73,0.0,1.12,1.61,2.0,1.16,1.39,TINGGI,SINTETIS,1.61,True
+2026-01-26,bb-9,Minyak Goreng,Bahan Baku,tabung,1.61,0.0,0.5,1.11,2.0,1.02,1.09,TINGGI,SINTETIS,1.11,True
+2026-01-27,bb-9,Minyak Goreng,Bahan Baku,tabung,1.11,3.0,1.39,2.72,2.0,1.01,2.7,TINGGI,SINTETIS,2.72,True
+2026-01-28,bb-9,Minyak Goreng,Bahan Baku,tabung,2.72,0.0,1.29,1.43,2.0,1.03,1.39,TINGGI,SINTETIS,1.43,True
+2026-01-29,bb-9,Minyak Goreng,Bahan Baku,tabung,1.43,0.0,1.44,0.0,2.0,1.1,0.0,TINGGI,SINTETIS,0.0,True
+2026-01-30,bb-9,Minyak Goreng,Bahan Baku,tabung,0.0,3.0,1.17,1.83,2.0,1.17,1.56,TINGGI,SINTETIS,1.83,True
+2026-01-31,bb-9,Minyak Goreng,Bahan Baku,tabung,1.83,0.0,1.04,0.79,2.0,1.14,0.7,TINGGI,SINTETIS,0.79,True
+2026-02-01,bb-9,Minyak Goreng,Bahan Baku,tabung,0.79,3.0,0.8,2.99,2.0,1.09,2.74,TINGGI,SINTETIS,2.99,True
+2026-02-02,bb-9,Minyak Goreng,Bahan Baku,tabung,2.99,0.0,1.42,1.57,2.0,1.22,1.29,TINGGI,SINTETIS,1.57,True
+2026-02-03,bb-9,Minyak Goreng,Bahan Baku,tabung,1.57,0.0,1.34,0.23,2.0,1.21,0.19,TINGGI,SINTETIS,0.23,True
+2026-02-04,bb-9,Minyak Goreng,Bahan Baku,tabung,0.23,3.0,0.35,2.88,2.0,1.08,2.67,TINGGI,SINTETIS,2.88,True
+2026-02-05,bb-9,Minyak Goreng,Bahan Baku,tabung,2.88,0.0,0.33,2.55,2.0,0.92,2.77,TINGGI,SINTETIS,2.55,True
+2026-02-06,bb-9,Minyak Goreng,Bahan Baku,tabung,2.55,0.0,0.75,1.8,2.0,0.86,2.09,TINGGI,SINTETIS,1.8,True
+2026-02-07,bb-9,Minyak Goreng,Bahan Baku,tabung,1.8,0.0,1.27,0.53,2.0,0.89,0.59,TINGGI,SINTETIS,0.53,True
+2026-02-08,bb-9,Minyak Goreng,Bahan Baku,tabung,0.53,3.0,1.48,2.05,2.0,0.99,2.07,TINGGI,SINTETIS,2.05,True
+2026-02-09,bb-9,Minyak Goreng,Bahan Baku,tabung,2.05,0.0,0.48,1.57,2.0,0.86,1.83,TINGGI,SINTETIS,1.57,True
+2026-02-10,bb-9,Minyak Goreng,Bahan Baku,tabung,1.57,0.0,1.01,0.56,2.0,0.81,0.69,TINGGI,SINTETIS,0.56,True
+2026-02-11,bb-9,Minyak Goreng,Bahan Baku,tabung,0.56,3.0,0.76,2.8,2.0,0.87,3.22,SEDANG,SINTETIS,2.8,True
+2026-02-12,bb-9,Minyak Goreng,Bahan Baku,tabung,2.8,0.0,1.46,1.34,2.0,1.03,1.3,TINGGI,SINTETIS,1.34,True
+2026-02-13,bb-9,Minyak Goreng,Bahan Baku,tabung,1.34,3.0,1.31,3.03,2.0,1.11,2.73,TINGGI,SINTETIS,3.03,True
+2026-02-14,bb-9,Minyak Goreng,Bahan Baku,tabung,3.03,0.0,1.31,1.72,2.0,1.12,1.54,TINGGI,SINTETIS,1.72,True
+2026-02-15,bb-9,Minyak Goreng,Bahan Baku,tabung,1.72,0.0,0.86,0.86,2.0,1.03,0.84,TINGGI,SINTETIS,0.86,True
+2026-02-16,bb-9,Minyak Goreng,Bahan Baku,tabung,0.86,3.0,0.8,3.06,2.0,1.07,2.85,TINGGI,SINTETIS,3.06,True
+2026-02-17,bb-9,Minyak Goreng,Bahan Baku,tabung,3.06,0.0,0.63,2.43,2.0,1.02,2.39,TINGGI,SINTETIS,2.43,True
+2026-02-18,bb-9,Minyak Goreng,Bahan Baku,tabung,2.43,0.0,0.37,2.06,2.0,0.96,2.14,TINGGI,SINTETIS,2.06,True
+2026-02-19,bb-9,Minyak Goreng,Bahan Baku,tabung,2.06,0.0,1.34,0.72,2.0,0.95,0.76,TINGGI,SINTETIS,0.72,True
+2026-02-20,bb-9,Minyak Goreng,Bahan Baku,tabung,0.72,3.0,1.28,2.44,2.0,0.94,2.59,TINGGI,SINTETIS,2.44,True
+2026-02-21,bb-9,Minyak Goreng,Bahan Baku,tabung,2.44,0.0,1.5,0.94,2.0,0.97,0.97,TINGGI,SINTETIS,0.94,True
+2026-02-22,bb-9,Minyak Goreng,Bahan Baku,tabung,0.94,3.0,1.5,2.44,2.0,1.06,2.3,TINGGI,SINTETIS,2.44,True
+2026-02-23,bb-9,Minyak Goreng,Bahan Baku,tabung,2.44,0.0,0.97,1.47,2.0,1.08,1.36,TINGGI,SINTETIS,1.47,True
+2026-02-24,bb-9,Minyak Goreng,Bahan Baku,tabung,1.47,0.0,1.22,0.25,2.0,1.17,0.21,TINGGI,SINTETIS,0.25,True
+2026-02-25,bb-9,Minyak Goreng,Bahan Baku,tabung,0.25,3.0,1.43,1.82,2.0,1.32,1.38,TINGGI,SINTETIS,1.82,True
+2026-02-26,bb-9,Minyak Goreng,Bahan Baku,tabung,1.82,0.0,1.32,0.5,2.0,1.32,0.38,TINGGI,SINTETIS,0.5,True
+2026-02-27,bb-9,Minyak Goreng,Bahan Baku,tabung,0.5,3.0,0.6,2.9,2.0,1.22,2.38,TINGGI,SINTETIS,2.9,True
+2026-02-28,bb-9,Minyak Goreng,Bahan Baku,tabung,2.9,0.0,0.84,2.06,2.0,1.13,1.83,TINGGI,SINTETIS,2.06,True
+2026-03-01,bb-9,Minyak Goreng,Bahan Baku,tabung,2.06,0.0,0.45,1.61,2.0,0.98,1.65,TINGGI,SINTETIS,1.61,True
+2026-01-01,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.0,0.0,1.44,4.56,4.0,1.44,3.17,SEDANG,SINTETIS,4.56,True
+2026-01-02,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.56,0.0,1.03,3.53,4.0,1.23,2.86,TINGGI,SINTETIS,3.53,True
+2026-01-03,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.53,0.0,0.57,2.96,4.0,1.01,2.92,TINGGI,SINTETIS,2.96,True
+2026-01-04,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.96,0.0,1.11,1.85,4.0,1.04,1.78,TINGGI,SINTETIS,1.85,True
+2026-01-05,bb-10,Bumbu Pelengkap,Bahan Baku,pack,1.85,6.0,1.04,6.81,4.0,1.04,6.56,SEDANG,SINTETIS,6.81,True
+2026-01-06,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.81,0.0,0.73,6.08,4.0,0.99,6.16,SEDANG,SINTETIS,6.08,True
+2026-01-07,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.08,0.0,0.44,5.64,4.0,0.91,6.21,SEDANG,SINTETIS,5.64,True
+2026-01-08,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.64,0.0,1.11,4.53,4.0,0.86,5.26,SEDANG,SINTETIS,4.53,True
+2026-01-09,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.53,0.0,0.92,3.61,4.0,0.85,4.27,SEDANG,SINTETIS,3.61,True
+2026-01-10,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.61,0.0,1.23,2.38,4.0,0.94,2.53,TINGGI,SINTETIS,2.38,True
+2026-01-11,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.38,6.0,0.92,7.46,4.0,0.91,8.17,RENDAH,SINTETIS,7.46,True
+2026-01-12,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.46,0.0,1.32,6.14,4.0,0.95,6.44,SEDANG,SINTETIS,6.14,True
+2026-01-13,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.14,0.0,0.96,5.18,4.0,0.99,5.26,SEDANG,SINTETIS,5.18,True
+2026-01-14,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.18,0.0,0.97,4.21,4.0,1.06,3.97,SEDANG,SINTETIS,4.21,True
+2026-01-15,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.21,0.0,1.35,2.86,4.0,1.1,2.61,TINGGI,SINTETIS,2.86,True
+2026-01-16,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.86,0.0,0.78,2.08,4.0,1.08,1.93,TINGGI,SINTETIS,2.08,True
+2026-01-17,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.08,6.0,0.46,7.62,4.0,0.97,7.89,RENDAH,SINTETIS,7.62,True
+2026-01-18,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.62,0.0,0.33,7.29,4.0,0.88,8.27,RENDAH,SINTETIS,7.29,True
+2026-01-19,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.29,0.0,1.21,6.08,4.0,0.87,7.02,RENDAH,SINTETIS,6.08,True
+2026-01-20,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.08,0.0,1.04,5.04,4.0,0.88,5.75,SEDANG,SINTETIS,5.04,True
+2026-01-21,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.04,0.0,1.14,3.9,4.0,0.9,4.33,SEDANG,SINTETIS,3.9,True
+2026-01-22,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.9,0.0,0.56,3.34,4.0,0.79,4.24,SEDANG,SINTETIS,3.34,True
+2026-01-23,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.34,0.0,0.46,2.88,4.0,0.74,3.88,SEDANG,SINTETIS,2.88,True
+2026-01-24,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.88,0.0,0.32,2.56,4.0,0.72,3.54,SEDANG,SINTETIS,2.56,True
+2026-01-25,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.56,6.0,0.72,7.84,4.0,0.78,10.07,RENDAH,SINTETIS,7.84,True
+2026-01-26,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.84,0.0,1.01,6.83,4.0,0.75,9.11,RENDAH,SINTETIS,6.83,True
+2026-01-27,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.83,0.0,0.77,6.06,4.0,0.71,8.52,RENDAH,SINTETIS,6.06,True
+2026-01-28,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.06,0.0,0.82,5.24,4.0,0.67,7.87,RENDAH,SINTETIS,5.24,True
+2026-01-29,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.24,0.0,1.38,3.86,4.0,0.78,4.93,SEDANG,SINTETIS,3.86,True
+2026-01-30,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.86,0.0,0.72,3.14,4.0,0.82,3.83,SEDANG,SINTETIS,3.14,True
+2026-01-31,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.14,0.0,0.92,2.22,4.0,0.91,2.45,TINGGI,SINTETIS,2.22,True
+2026-02-01,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.22,6.0,1.24,6.98,4.0,0.98,7.12,RENDAH,SINTETIS,6.98,True
+2026-02-02,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.98,0.0,0.78,6.2,4.0,0.95,6.55,SEDANG,SINTETIS,6.2,True
+2026-02-03,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.2,0.0,1.05,5.15,4.0,0.99,5.22,SEDANG,SINTETIS,5.15,True
+2026-02-04,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.15,0.0,1.33,3.82,4.0,1.06,3.6,SEDANG,SINTETIS,3.82,True
+2026-02-05,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.82,0.0,1.44,2.38,4.0,1.07,2.23,TINGGI,SINTETIS,2.38,True
+2026-02-06,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.38,6.0,0.48,7.9,4.0,1.03,7.64,RENDAH,SINTETIS,7.9,True
+2026-02-07,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.9,0.0,1.41,6.49,4.0,1.1,5.88,SEDANG,SINTETIS,6.49,True
+2026-02-08,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.49,0.0,0.89,5.6,4.0,1.05,5.31,SEDANG,SINTETIS,5.6,True
+2026-02-09,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.6,0.0,0.61,4.99,4.0,1.03,4.84,SEDANG,SINTETIS,4.99,True
+2026-02-10,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.99,0.0,0.85,4.14,4.0,1.0,4.13,SEDANG,SINTETIS,4.14,True
+2026-02-11,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.14,0.0,1.48,2.66,4.0,1.02,2.6,TINGGI,SINTETIS,2.66,True
+2026-02-12,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.66,6.0,0.89,7.77,4.0,0.94,8.23,RENDAH,SINTETIS,7.77,True
+2026-02-13,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.77,0.0,0.69,7.08,4.0,0.97,7.27,RENDAH,SINTETIS,7.08,True
+2026-02-14,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.08,0.0,1.06,6.02,4.0,0.92,6.51,SEDANG,SINTETIS,6.02,True
+2026-02-15,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.02,0.0,0.59,5.43,4.0,0.88,6.16,SEDANG,SINTETIS,5.43,True
+2026-02-16,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.43,0.0,0.39,5.04,4.0,0.85,5.93,SEDANG,SINTETIS,5.04,True
+2026-02-17,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.04,0.0,0.45,4.59,4.0,0.79,5.79,SEDANG,SINTETIS,4.59,True
+2026-02-18,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.59,0.0,0.45,4.14,4.0,0.65,6.41,SEDANG,SINTETIS,4.14,True
+2026-02-19,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.14,0.0,0.48,3.66,4.0,0.59,6.23,SEDANG,SINTETIS,3.66,True
+2026-02-20,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.66,0.0,0.47,3.19,4.0,0.56,5.74,SEDANG,SINTETIS,3.19,True
+2026-02-21,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.19,0.0,1.07,2.12,4.0,0.56,3.81,SEDANG,SINTETIS,2.12,True
+2026-02-22,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.12,6.0,0.52,7.6,4.0,0.55,13.89,RENDAH,SINTETIS,7.6,True
+2026-02-23,bb-10,Bumbu Pelengkap,Bahan Baku,pack,7.6,0.0,0.71,6.89,4.0,0.59,11.62,RENDAH,SINTETIS,6.89,True
+2026-02-24,bb-10,Bumbu Pelengkap,Bahan Baku,pack,6.89,0.0,1.38,5.51,4.0,0.73,7.59,RENDAH,SINTETIS,5.51,True
+2026-02-25,bb-10,Bumbu Pelengkap,Bahan Baku,pack,5.51,0.0,0.87,4.64,4.0,0.79,5.91,SEDANG,SINTETIS,4.64,True
+2026-02-26,bb-10,Bumbu Pelengkap,Bahan Baku,pack,4.64,0.0,1.1,3.54,4.0,0.87,4.05,SEDANG,SINTETIS,3.54,True
+2026-02-27,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.54,0.0,0.51,3.03,4.0,0.88,3.44,SEDANG,SINTETIS,3.03,True
+2026-02-28,bb-10,Bumbu Pelengkap,Bahan Baku,pack,3.03,0.0,0.53,2.5,4.0,0.8,3.11,SEDANG,SINTETIS,2.5,True
+2026-03-01,bb-10,Bumbu Pelengkap,Bahan Baku,pack,2.5,6.0,0.35,8.15,4.0,0.78,10.47,RENDAH,SINTETIS,8.15,True
+2026-01-01,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,120.0,0.0,5.03,114.97,50.0,5.03,22.86,RENDAH,SINTETIS,114.97,True
+2026-01-02,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,114.97,0.0,6.34,108.63,50.0,5.68,19.11,RENDAH,SINTETIS,108.63,True
+2026-01-03,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,108.63,0.0,5.12,103.51,50.0,5.5,18.83,RENDAH,SINTETIS,103.51,True
+2026-01-04,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,103.51,0.0,4.06,99.45,50.0,5.14,19.36,RENDAH,SINTETIS,99.45,True
+2026-01-05,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,99.45,0.0,4.45,95.0,50.0,5.0,19.0,RENDAH,SINTETIS,95.0,True
+2026-01-06,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,95.0,0.0,8.53,86.47,50.0,5.59,15.47,RENDAH,SINTETIS,86.47,True
+2026-01-07,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,86.47,0.0,5.48,80.99,50.0,5.57,14.53,RENDAH,SINTETIS,80.99,True
+2026-01-08,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,80.99,0.0,7.37,73.62,50.0,5.91,12.46,RENDAH,SINTETIS,73.62,True
+2026-01-09,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,73.62,0.0,9.04,64.58,50.0,6.29,10.26,RENDAH,SINTETIS,64.58,True
+2026-01-10,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,64.58,0.0,11.28,53.3,50.0,7.17,7.43,RENDAH,SINTETIS,53.3,True
+2026-01-11,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,53.3,0.0,3.47,49.83,50.0,7.09,7.03,RENDAH,SINTETIS,49.83,True
+2026-01-12,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,49.83,0.0,12.59,37.24,50.0,8.25,4.51,SEDANG,SINTETIS,37.24,True
+2026-01-13,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,37.24,0.0,10.53,26.71,50.0,8.54,3.13,SEDANG,SINTETIS,26.71,True
+2026-01-14,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,26.71,75.0,3.98,97.73,50.0,8.32,11.74,RENDAH,SINTETIS,97.73,True
+2026-01-15,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,97.73,0.0,13.48,84.25,50.0,9.2,9.16,RENDAH,SINTETIS,84.25,True
+2026-01-16,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,84.25,0.0,14.05,70.2,50.0,9.91,7.08,RENDAH,SINTETIS,70.2,True
+2026-01-17,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,70.2,0.0,3.73,66.47,50.0,8.83,7.53,RENDAH,SINTETIS,66.47,True
+2026-01-18,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,66.47,0.0,6.32,60.15,50.0,9.24,6.51,SEDANG,SINTETIS,60.15,True
+2026-01-19,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,60.15,0.0,12.67,47.48,50.0,9.25,5.13,SEDANG,SINTETIS,47.48,True
+2026-01-20,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,47.48,0.0,11.98,35.5,50.0,9.46,3.75,SEDANG,SINTETIS,35.5,True
+2026-01-21,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,35.5,0.0,5.21,30.29,50.0,9.63,3.14,SEDANG,SINTETIS,30.29,True
+2026-01-22,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,30.29,75.0,5.51,99.78,50.0,8.5,11.74,RENDAH,SINTETIS,99.78,True
+2026-01-23,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,99.78,0.0,7.45,92.33,50.0,7.55,12.22,RENDAH,SINTETIS,92.33,True
+2026-01-24,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,92.33,0.0,8.81,83.52,50.0,8.28,10.09,RENDAH,SINTETIS,83.52,True
+2026-01-25,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,83.52,0.0,10.42,73.1,50.0,8.86,8.25,RENDAH,SINTETIS,73.1,True
+2026-01-26,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,73.1,0.0,7.43,65.67,50.0,8.12,8.09,RENDAH,SINTETIS,65.67,True
+2026-01-27,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,65.67,0.0,8.55,57.12,50.0,7.63,7.49,RENDAH,SINTETIS,57.12,True
+2026-01-28,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,57.12,0.0,11.97,45.15,50.0,8.59,5.26,SEDANG,SINTETIS,45.15,True
+2026-01-29,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,45.15,0.0,3.44,41.71,50.0,8.3,5.03,SEDANG,SINTETIS,41.71,True
+2026-01-30,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,41.71,0.0,6.03,35.68,50.0,8.09,4.41,SEDANG,SINTETIS,35.68,True
+2026-01-31,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,35.68,0.0,11.56,24.12,50.0,8.49,2.84,TINGGI,SINTETIS,24.12,True
+2026-02-01,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,24.12,75.0,13.74,85.38,50.0,8.96,9.53,RENDAH,SINTETIS,85.38,True
+2026-02-02,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,85.38,0.0,9.14,76.24,50.0,9.2,8.28,RENDAH,SINTETIS,76.24,True
+2026-02-03,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,76.24,0.0,9.39,66.85,50.0,9.32,7.17,RENDAH,SINTETIS,66.85,True
+2026-02-04,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,66.85,0.0,4.29,62.56,50.0,8.23,7.6,RENDAH,SINTETIS,62.56,True
+2026-02-05,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,62.56,0.0,8.37,54.19,50.0,8.93,6.07,SEDANG,SINTETIS,54.19,True
+2026-02-06,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,54.19,0.0,9.39,44.8,50.0,9.41,4.76,SEDANG,SINTETIS,44.8,True
+2026-02-07,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,44.8,0.0,5.91,38.89,50.0,8.6,4.52,SEDANG,SINTETIS,38.89,True
+2026-02-08,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,38.89,0.0,6.23,32.66,50.0,7.53,4.34,SEDANG,SINTETIS,32.66,True
+2026-02-09,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,32.66,75.0,7.53,100.13,50.0,7.3,13.71,RENDAH,SINTETIS,100.13,True
+2026-02-10,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,100.13,0.0,3.24,96.89,50.0,6.42,15.09,RENDAH,SINTETIS,96.89,True
+2026-02-11,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,96.89,0.0,6.86,90.03,50.0,6.79,13.26,RENDAH,SINTETIS,90.03,True
+2026-02-12,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,90.03,0.0,5.54,84.49,50.0,6.39,13.23,RENDAH,SINTETIS,84.49,True
+2026-02-13,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,84.49,0.0,6.93,77.56,50.0,6.03,12.85,RENDAH,SINTETIS,77.56,True
+2026-02-14,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,77.56,0.0,4.44,73.12,50.0,5.82,12.55,RENDAH,SINTETIS,73.12,True
+2026-02-15,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,73.12,0.0,13.69,59.43,50.0,6.89,8.63,RENDAH,SINTETIS,59.43,True
+2026-02-16,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,59.43,0.0,10.12,49.31,50.0,7.26,6.79,SEDANG,SINTETIS,49.31,True
+2026-02-17,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,49.31,0.0,11.15,38.16,50.0,8.39,4.55,SEDANG,SINTETIS,38.16,True
+2026-02-18,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,38.16,0.0,12.47,25.69,50.0,9.19,2.79,TINGGI,SINTETIS,25.69,True
+2026-02-19,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,25.69,75.0,8.98,91.71,50.0,9.68,9.47,RENDAH,SINTETIS,91.71,True
+2026-02-20,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,91.71,0.0,4.04,87.67,50.0,9.27,9.46,RENDAH,SINTETIS,87.67,True
+2026-02-21,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,87.67,0.0,9.45,78.22,50.0,9.99,7.83,RENDAH,SINTETIS,78.22,True
+2026-02-22,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,78.22,0.0,10.04,68.18,50.0,9.46,7.2,RENDAH,SINTETIS,68.18,True
+2026-02-23,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,68.18,0.0,11.95,56.23,50.0,9.73,5.78,SEDANG,SINTETIS,56.23,True
+2026-02-24,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,56.23,0.0,8.18,48.05,50.0,9.3,5.17,SEDANG,SINTETIS,48.05,True
+2026-02-25,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,48.05,0.0,4.53,43.52,50.0,8.17,5.33,SEDANG,SINTETIS,43.52,True
+2026-02-26,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,43.52,0.0,6.41,37.11,50.0,7.8,4.76,SEDANG,SINTETIS,37.11,True
+2026-02-27,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,37.11,0.0,7.36,29.75,50.0,8.27,3.6,SEDANG,SINTETIS,29.75,True
+2026-02-28,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,29.75,75.0,10.75,94.0,50.0,8.46,11.11,RENDAH,SINTETIS,94.0,True
+2026-03-01,pk-1,Paper Box / Mika Dimsum,Packaging,pcs,94.0,0.0,9.85,84.15,50.0,8.43,9.98,RENDAH,SINTETIS,84.15,True
+2026-01-01,pk-2,Cup Saus,Packaging,pcs,70.0,0.0,7.27,62.73,50.0,7.27,8.63,RENDAH,SINTETIS,62.73,True
+2026-01-02,pk-2,Cup Saus,Packaging,pcs,62.73,0.0,14.84,47.89,50.0,11.06,4.33,SEDANG,SINTETIS,47.89,True
+2026-01-03,pk-2,Cup Saus,Packaging,pcs,47.89,0.0,10.27,37.62,50.0,10.79,3.49,SEDANG,SINTETIS,37.62,True
+2026-01-04,pk-2,Cup Saus,Packaging,pcs,37.62,0.0,5.85,31.77,50.0,9.56,3.32,SEDANG,SINTETIS,31.77,True
+2026-01-05,pk-2,Cup Saus,Packaging,pcs,31.77,75.0,4.22,102.55,50.0,8.49,12.08,RENDAH,SINTETIS,102.55,True
+2026-01-06,pk-2,Cup Saus,Packaging,pcs,102.55,0.0,4.83,97.72,50.0,7.88,12.4,RENDAH,SINTETIS,97.72,True
+2026-01-07,pk-2,Cup Saus,Packaging,pcs,97.72,0.0,5.95,91.77,50.0,7.6,12.07,RENDAH,SINTETIS,91.77,True
+2026-01-08,pk-2,Cup Saus,Packaging,pcs,91.77,0.0,4.93,86.84,50.0,7.27,11.94,RENDAH,SINTETIS,86.84,True
+2026-01-09,pk-2,Cup Saus,Packaging,pcs,86.84,0.0,5.24,81.6,50.0,5.9,13.83,RENDAH,SINTETIS,81.6,True
+2026-01-10,pk-2,Cup Saus,Packaging,pcs,81.6,0.0,6.42,75.18,50.0,5.35,14.06,RENDAH,SINTETIS,75.18,True
+2026-01-11,pk-2,Cup Saus,Packaging,pcs,75.18,0.0,5.08,70.1,50.0,5.24,13.38,RENDAH,SINTETIS,70.1,True
+2026-01-12,pk-2,Cup Saus,Packaging,pcs,70.1,0.0,13.76,56.34,50.0,6.6,8.53,RENDAH,SINTETIS,56.34,True
+2026-01-13,pk-2,Cup Saus,Packaging,pcs,56.34,0.0,3.96,52.38,50.0,6.48,8.09,RENDAH,SINTETIS,52.38,True
+2026-01-14,pk-2,Cup Saus,Packaging,pcs,52.38,0.0,9.29,43.09,50.0,6.95,6.2,SEDANG,SINTETIS,43.09,True
+2026-01-15,pk-2,Cup Saus,Packaging,pcs,43.09,0.0,7.92,35.17,50.0,7.38,4.76,SEDANG,SINTETIS,35.17,True
+2026-01-16,pk-2,Cup Saus,Packaging,pcs,35.17,0.0,14.79,20.38,50.0,8.75,2.33,TINGGI,SINTETIS,20.38,True
+2026-01-17,pk-2,Cup Saus,Packaging,pcs,20.38,75.0,4.34,91.04,50.0,8.45,10.78,RENDAH,SINTETIS,91.04,True
+2026-01-18,pk-2,Cup Saus,Packaging,pcs,91.04,0.0,7.77,83.27,50.0,8.83,9.43,RENDAH,SINTETIS,83.27,True
+2026-01-19,pk-2,Cup Saus,Packaging,pcs,83.27,0.0,14.63,68.64,50.0,8.96,7.66,RENDAH,SINTETIS,68.64,True
+2026-01-20,pk-2,Cup Saus,Packaging,pcs,68.64,0.0,13.39,55.25,50.0,10.3,5.36,SEDANG,SINTETIS,55.25,True
+2026-01-21,pk-2,Cup Saus,Packaging,pcs,55.25,0.0,12.8,42.45,50.0,10.81,3.93,SEDANG,SINTETIS,42.45,True
+2026-01-22,pk-2,Cup Saus,Packaging,pcs,42.45,0.0,6.09,36.36,50.0,10.54,3.45,SEDANG,SINTETIS,36.36,True
+2026-01-23,pk-2,Cup Saus,Packaging,pcs,36.36,0.0,5.05,31.31,50.0,9.15,3.42,SEDANG,SINTETIS,31.31,True
+2026-01-24,pk-2,Cup Saus,Packaging,pcs,31.31,75.0,11.02,95.29,50.0,10.11,9.43,RENDAH,SINTETIS,95.29,True
+2026-01-25,pk-2,Cup Saus,Packaging,pcs,95.29,0.0,14.15,81.14,50.0,11.02,7.36,RENDAH,SINTETIS,81.14,True
+2026-01-26,pk-2,Cup Saus,Packaging,pcs,81.14,0.0,9.68,71.46,50.0,10.31,6.93,SEDANG,SINTETIS,71.46,True
+2026-01-27,pk-2,Cup Saus,Packaging,pcs,71.46,0.0,9.86,61.6,50.0,9.81,6.28,SEDANG,SINTETIS,61.6,True
+2026-01-28,pk-2,Cup Saus,Packaging,pcs,61.6,0.0,6.36,55.24,50.0,8.89,6.22,SEDANG,SINTETIS,55.24,True
+2026-01-29,pk-2,Cup Saus,Packaging,pcs,55.24,0.0,12.23,43.01,50.0,9.76,4.4,SEDANG,SINTETIS,43.01,True
+2026-01-30,pk-2,Cup Saus,Packaging,pcs,43.01,0.0,5.24,37.77,50.0,9.79,3.86,SEDANG,SINTETIS,37.77,True
+2026-01-31,pk-2,Cup Saus,Packaging,pcs,37.77,0.0,6.88,30.89,50.0,9.2,3.36,SEDANG,SINTETIS,30.89,True
+2026-02-01,pk-2,Cup Saus,Packaging,pcs,30.89,75.0,8.11,97.78,50.0,8.34,11.73,RENDAH,SINTETIS,97.78,True
+2026-02-02,pk-2,Cup Saus,Packaging,pcs,97.78,0.0,9.09,88.69,50.0,8.25,10.75,RENDAH,SINTETIS,88.69,True
+2026-02-03,pk-2,Cup Saus,Packaging,pcs,88.69,0.0,5.91,82.78,50.0,7.69,10.77,RENDAH,SINTETIS,82.78,True
+2026-02-04,pk-2,Cup Saus,Packaging,pcs,82.78,0.0,4.38,78.4,50.0,7.41,10.59,RENDAH,SINTETIS,78.4,True
+2026-02-05,pk-2,Cup Saus,Packaging,pcs,78.4,0.0,10.33,68.07,50.0,7.13,9.54,RENDAH,SINTETIS,68.07,True
+2026-02-06,pk-2,Cup Saus,Packaging,pcs,68.07,0.0,6.46,61.61,50.0,7.31,8.43,RENDAH,SINTETIS,61.61,True
+2026-02-07,pk-2,Cup Saus,Packaging,pcs,61.61,0.0,9.97,51.64,50.0,7.75,6.66,SEDANG,SINTETIS,51.64,True
+2026-02-08,pk-2,Cup Saus,Packaging,pcs,51.64,0.0,4.85,46.79,50.0,7.28,6.42,SEDANG,SINTETIS,46.79,True
+2026-02-09,pk-2,Cup Saus,Packaging,pcs,46.79,0.0,8.77,38.02,50.0,7.24,5.25,SEDANG,SINTETIS,38.02,True
+2026-02-10,pk-2,Cup Saus,Packaging,pcs,38.02,0.0,9.39,28.63,50.0,7.74,3.7,SEDANG,SINTETIS,28.63,True
+2026-02-11,pk-2,Cup Saus,Packaging,pcs,28.63,75.0,3.62,100.01,50.0,7.63,13.11,RENDAH,SINTETIS,100.01,True
+2026-02-12,pk-2,Cup Saus,Packaging,pcs,100.01,0.0,7.04,92.97,50.0,7.16,12.99,RENDAH,SINTETIS,92.97,True
+2026-02-13,pk-2,Cup Saus,Packaging,pcs,92.97,0.0,4.61,88.36,50.0,6.89,12.82,RENDAH,SINTETIS,88.36,True
+2026-02-14,pk-2,Cup Saus,Packaging,pcs,88.36,0.0,3.76,84.6,50.0,6.01,14.09,RENDAH,SINTETIS,84.6,True
+2026-02-15,pk-2,Cup Saus,Packaging,pcs,84.6,0.0,14.88,69.72,50.0,7.44,9.37,RENDAH,SINTETIS,69.72,True
+2026-02-16,pk-2,Cup Saus,Packaging,pcs,69.72,0.0,6.87,62.85,50.0,7.17,8.77,RENDAH,SINTETIS,62.85,True
+2026-02-17,pk-2,Cup Saus,Packaging,pcs,62.85,0.0,12.72,50.13,50.0,7.64,6.56,SEDANG,SINTETIS,50.13,True
+2026-02-18,pk-2,Cup Saus,Packaging,pcs,50.13,0.0,6.06,44.07,50.0,7.99,5.51,SEDANG,SINTETIS,44.07,True
+2026-02-19,pk-2,Cup Saus,Packaging,pcs,44.07,0.0,11.18,32.89,50.0,8.58,3.83,SEDANG,SINTETIS,32.89,True
+2026-02-20,pk-2,Cup Saus,Packaging,pcs,32.89,75.0,12.12,95.77,50.0,9.66,9.92,RENDAH,SINTETIS,95.77,True
+2026-02-21,pk-2,Cup Saus,Packaging,pcs,95.77,0.0,10.15,85.62,50.0,10.57,8.1,RENDAH,SINTETIS,85.62,True
+2026-02-22,pk-2,Cup Saus,Packaging,pcs,85.62,0.0,8.66,76.96,50.0,9.68,7.95,RENDAH,SINTETIS,76.96,True
+2026-02-23,pk-2,Cup Saus,Packaging,pcs,76.96,0.0,7.94,69.02,50.0,9.83,7.02,RENDAH,SINTETIS,69.02,True
+2026-02-24,pk-2,Cup Saus,Packaging,pcs,69.02,0.0,7.19,61.83,50.0,9.04,6.84,SEDANG,SINTETIS,61.83,True
+2026-02-25,pk-2,Cup Saus,Packaging,pcs,61.83,0.0,14.15,47.68,50.0,10.2,4.68,SEDANG,SINTETIS,47.68,True
+2026-02-26,pk-2,Cup Saus,Packaging,pcs,47.68,0.0,12.97,34.71,50.0,10.45,3.32,SEDANG,SINTETIS,34.71,True
+2026-02-27,pk-2,Cup Saus,Packaging,pcs,34.71,75.0,14.58,95.13,50.0,10.81,8.8,RENDAH,SINTETIS,95.13,True
+2026-02-28,pk-2,Cup Saus,Packaging,pcs,95.13,0.0,4.49,90.64,50.0,10.0,9.07,RENDAH,SINTETIS,90.64,True
+2026-03-01,pk-2,Cup Saus,Packaging,pcs,90.64,0.0,11.77,78.87,50.0,10.44,7.55,RENDAH,SINTETIS,78.87,True
+2026-01-01,pk-3,Sumpit,Packaging,pasang,90.0,0.0,11.41,78.59,40.0,11.41,6.89,SEDANG,SINTETIS,78.59,True
+2026-01-02,pk-3,Sumpit,Packaging,pasang,78.59,0.0,4.14,74.45,40.0,7.78,9.58,RENDAH,SINTETIS,74.45,True
+2026-01-03,pk-3,Sumpit,Packaging,pasang,74.45,0.0,3.04,71.41,40.0,6.2,11.52,RENDAH,SINTETIS,71.41,True
+2026-01-04,pk-3,Sumpit,Packaging,pasang,71.41,0.0,9.51,61.9,40.0,7.02,8.81,RENDAH,SINTETIS,61.9,True
+2026-01-05,pk-3,Sumpit,Packaging,pasang,61.9,0.0,7.91,53.99,40.0,7.2,7.5,RENDAH,SINTETIS,53.99,True
+2026-01-06,pk-3,Sumpit,Packaging,pasang,53.99,0.0,10.48,43.51,40.0,7.75,5.62,SEDANG,SINTETIS,43.51,True
+2026-01-07,pk-3,Sumpit,Packaging,pasang,43.51,0.0,3.74,39.77,40.0,7.18,5.54,SEDANG,SINTETIS,39.77,True
+2026-01-08,pk-3,Sumpit,Packaging,pasang,39.77,0.0,10.03,29.74,40.0,6.98,4.26,SEDANG,SINTETIS,29.74,True
+2026-01-09,pk-3,Sumpit,Packaging,pasang,29.74,0.0,4.34,25.4,40.0,7.01,3.62,SEDANG,SINTETIS,25.4,True
+2026-01-10,pk-3,Sumpit,Packaging,pasang,25.4,60.0,3.97,81.43,40.0,7.14,11.4,RENDAH,SINTETIS,81.43,True
+2026-01-11,pk-3,Sumpit,Packaging,pasang,81.43,0.0,3.98,77.45,40.0,6.35,12.2,RENDAH,SINTETIS,77.45,True
+2026-01-12,pk-3,Sumpit,Packaging,pasang,77.45,0.0,10.22,67.23,40.0,6.68,10.06,RENDAH,SINTETIS,67.23,True
+2026-01-13,pk-3,Sumpit,Packaging,pasang,67.23,0.0,8.79,58.44,40.0,6.44,9.08,RENDAH,SINTETIS,58.44,True
+2026-01-14,pk-3,Sumpit,Packaging,pasang,58.44,0.0,7.42,51.02,40.0,6.96,7.33,RENDAH,SINTETIS,51.02,True
+2026-01-15,pk-3,Sumpit,Packaging,pasang,51.02,0.0,5.84,45.18,40.0,6.37,7.1,RENDAH,SINTETIS,45.18,True
+2026-01-16,pk-3,Sumpit,Packaging,pasang,45.18,0.0,10.82,34.36,40.0,7.29,4.71,SEDANG,SINTETIS,34.36,True
+2026-01-17,pk-3,Sumpit,Packaging,pasang,34.36,0.0,6.17,28.19,40.0,7.61,3.71,SEDANG,SINTETIS,28.19,True
+2026-01-18,pk-3,Sumpit,Packaging,pasang,28.19,0.0,10.24,17.95,40.0,8.5,2.11,TINGGI,SINTETIS,17.95,True
+2026-01-19,pk-3,Sumpit,Packaging,pasang,17.95,60.0,6.62,71.33,40.0,7.99,8.93,RENDAH,SINTETIS,71.33,True
+2026-01-20,pk-3,Sumpit,Packaging,pasang,71.33,0.0,6.02,65.31,40.0,7.59,8.6,RENDAH,SINTETIS,65.31,True
+2026-01-21,pk-3,Sumpit,Packaging,pasang,65.31,0.0,6.84,58.47,40.0,7.51,7.79,RENDAH,SINTETIS,58.47,True
+2026-01-22,pk-3,Sumpit,Packaging,pasang,58.47,0.0,5.29,53.18,40.0,7.43,7.16,RENDAH,SINTETIS,53.18,True
+2026-01-23,pk-3,Sumpit,Packaging,pasang,53.18,0.0,9.58,43.6,40.0,7.25,6.01,SEDANG,SINTETIS,43.6,True
+2026-01-24,pk-3,Sumpit,Packaging,pasang,43.6,0.0,7.23,36.37,40.0,7.4,4.91,SEDANG,SINTETIS,36.37,True
+2026-01-25,pk-3,Sumpit,Packaging,pasang,36.37,0.0,4.63,31.74,40.0,6.6,4.81,SEDANG,SINTETIS,31.74,True
+2026-01-26,pk-3,Sumpit,Packaging,pasang,31.74,0.0,11.04,20.7,40.0,7.23,2.86,TINGGI,SINTETIS,20.7,True
+2026-01-27,pk-3,Sumpit,Packaging,pasang,20.7,60.0,6.09,74.61,40.0,7.24,10.3,RENDAH,SINTETIS,74.61,True
+2026-01-28,pk-3,Sumpit,Packaging,pasang,74.61,0.0,7.62,66.99,40.0,7.35,9.11,RENDAH,SINTETIS,66.99,True
+2026-01-29,pk-3,Sumpit,Packaging,pasang,66.99,0.0,11.1,55.89,40.0,8.18,6.83,SEDANG,SINTETIS,55.89,True
+2026-01-30,pk-3,Sumpit,Packaging,pasang,55.89,0.0,8.39,47.5,40.0,8.01,5.93,SEDANG,SINTETIS,47.5,True
+2026-01-31,pk-3,Sumpit,Packaging,pasang,47.5,0.0,3.52,43.98,40.0,7.48,5.88,SEDANG,SINTETIS,43.98,True
+2026-02-01,pk-3,Sumpit,Packaging,pasang,43.98,0.0,11.42,32.56,40.0,8.45,3.85,SEDANG,SINTETIS,32.56,True
+2026-02-02,pk-3,Sumpit,Packaging,pasang,32.56,0.0,8.43,24.13,40.0,8.08,2.99,TINGGI,SINTETIS,24.13,True
+2026-02-03,pk-3,Sumpit,Packaging,pasang,24.13,60.0,5.62,78.51,40.0,8.01,9.8,RENDAH,SINTETIS,78.51,True
+2026-02-04,pk-3,Sumpit,Packaging,pasang,78.51,0.0,3.74,74.77,40.0,7.46,10.02,RENDAH,SINTETIS,74.77,True
+2026-02-05,pk-3,Sumpit,Packaging,pasang,74.77,0.0,10.02,64.75,40.0,7.31,8.86,RENDAH,SINTETIS,64.75,True
+2026-02-06,pk-3,Sumpit,Packaging,pasang,64.75,0.0,8.35,56.4,40.0,7.3,7.73,RENDAH,SINTETIS,56.4,True
+2026-02-07,pk-3,Sumpit,Packaging,pasang,56.4,0.0,7.52,48.88,40.0,7.87,6.21,SEDANG,SINTETIS,48.88,True
+2026-02-08,pk-3,Sumpit,Packaging,pasang,48.88,0.0,10.98,37.9,40.0,7.81,4.85,SEDANG,SINTETIS,37.9,True
+2026-02-09,pk-3,Sumpit,Packaging,pasang,37.9,0.0,9.97,27.93,40.0,8.03,3.48,SEDANG,SINTETIS,27.93,True
+2026-02-10,pk-3,Sumpit,Packaging,pasang,27.93,60.0,3.86,84.07,40.0,7.78,10.81,RENDAH,SINTETIS,84.07,True
+2026-02-11,pk-3,Sumpit,Packaging,pasang,84.07,0.0,5.39,78.68,40.0,8.01,9.82,RENDAH,SINTETIS,78.68,True
+2026-02-12,pk-3,Sumpit,Packaging,pasang,78.68,0.0,4.79,73.89,40.0,7.27,10.17,RENDAH,SINTETIS,73.89,True
+2026-02-13,pk-3,Sumpit,Packaging,pasang,73.89,0.0,9.54,64.35,40.0,7.44,8.65,RENDAH,SINTETIS,64.35,True
+2026-02-14,pk-3,Sumpit,Packaging,pasang,64.35,0.0,2.72,61.63,40.0,6.75,9.13,RENDAH,SINTETIS,61.63,True
+2026-02-15,pk-3,Sumpit,Packaging,pasang,61.63,0.0,7.87,53.76,40.0,6.31,8.53,RENDAH,SINTETIS,53.76,True
+2026-02-16,pk-3,Sumpit,Packaging,pasang,53.76,0.0,9.72,44.04,40.0,6.27,7.02,RENDAH,SINTETIS,44.04,True
+2026-02-17,pk-3,Sumpit,Packaging,pasang,44.04,0.0,10.82,33.22,40.0,7.26,4.57,SEDANG,SINTETIS,33.22,True
+2026-02-18,pk-3,Sumpit,Packaging,pasang,33.22,0.0,5.68,27.54,40.0,7.31,3.77,SEDANG,SINTETIS,27.54,True
+2026-02-19,pk-3,Sumpit,Packaging,pasang,27.54,60.0,10.28,77.26,40.0,8.09,9.55,RENDAH,SINTETIS,77.26,True
+2026-02-20,pk-3,Sumpit,Packaging,pasang,77.26,0.0,3.46,73.8,40.0,7.22,10.22,RENDAH,SINTETIS,73.8,True
+2026-02-21,pk-3,Sumpit,Packaging,pasang,73.8,0.0,10.53,63.27,40.0,8.34,7.59,RENDAH,SINTETIS,63.27,True
+2026-02-22,pk-3,Sumpit,Packaging,pasang,63.27,0.0,3.62,59.65,40.0,7.73,7.72,RENDAH,SINTETIS,59.65,True
+2026-02-23,pk-3,Sumpit,Packaging,pasang,59.65,0.0,6.21,53.44,40.0,7.23,7.39,RENDAH,SINTETIS,53.44,True
+2026-02-24,pk-3,Sumpit,Packaging,pasang,53.44,0.0,10.05,43.39,40.0,7.12,6.1,SEDANG,SINTETIS,43.39,True
+2026-02-25,pk-3,Sumpit,Packaging,pasang,43.39,0.0,3.84,39.55,40.0,6.86,5.77,SEDANG,SINTETIS,39.55,True
+2026-02-26,pk-3,Sumpit,Packaging,pasang,39.55,0.0,4.6,34.95,40.0,6.04,5.78,SEDANG,SINTETIS,34.95,True
+2026-02-27,pk-3,Sumpit,Packaging,pasang,34.95,0.0,9.33,25.62,40.0,6.88,3.72,SEDANG,SINTETIS,25.62,True
+2026-02-28,pk-3,Sumpit,Packaging,pasang,25.62,60.0,9.31,76.31,40.0,6.71,11.37,RENDAH,SINTETIS,76.31,True
+2026-03-01,pk-3,Sumpit,Packaging,pasang,76.31,0.0,8.56,67.75,40.0,7.41,9.14,RENDAH,SINTETIS,67.75,True
+2026-01-01,pk-4,Kantong Kresek,Packaging,pack,8.0,0.0,1.13,6.87,5.0,1.13,6.08,SEDANG,SINTETIS,6.87,True
+2026-01-02,pk-4,Kantong Kresek,Packaging,pack,6.87,0.0,0.95,5.92,5.0,1.04,5.69,SEDANG,SINTETIS,5.92,True
+2026-01-03,pk-4,Kantong Kresek,Packaging,pack,5.92,0.0,0.6,5.32,5.0,0.89,5.96,SEDANG,SINTETIS,5.32,True
+2026-01-04,pk-4,Kantong Kresek,Packaging,pack,5.32,0.0,0.71,4.61,5.0,0.85,5.44,SEDANG,SINTETIS,4.61,True
+2026-01-05,pk-4,Kantong Kresek,Packaging,pack,4.61,0.0,0.52,4.09,5.0,0.78,5.23,SEDANG,SINTETIS,4.09,True
+2026-01-06,pk-4,Kantong Kresek,Packaging,pack,4.09,0.0,1.39,2.7,5.0,0.88,3.06,SEDANG,SINTETIS,2.7,True
+2026-01-07,pk-4,Kantong Kresek,Packaging,pack,2.7,7.5,1.0,9.2,5.0,0.9,10.22,RENDAH,SINTETIS,9.2,True
+2026-01-08,pk-4,Kantong Kresek,Packaging,pack,9.2,0.0,0.78,8.42,5.0,0.85,9.91,RENDAH,SINTETIS,8.42,True
+2026-01-09,pk-4,Kantong Kresek,Packaging,pack,8.42,0.0,0.85,7.57,5.0,0.84,9.06,RENDAH,SINTETIS,7.57,True
+2026-01-10,pk-4,Kantong Kresek,Packaging,pack,7.57,0.0,1.44,6.13,5.0,0.96,6.41,SEDANG,SINTETIS,6.13,True
+2026-01-11,pk-4,Kantong Kresek,Packaging,pack,6.13,0.0,0.48,5.65,5.0,0.92,6.12,SEDANG,SINTETIS,5.65,True
+2026-01-12,pk-4,Kantong Kresek,Packaging,pack,5.65,0.0,1.0,4.65,5.0,0.99,4.69,SEDANG,SINTETIS,4.65,True
+2026-01-13,pk-4,Kantong Kresek,Packaging,pack,4.65,0.0,0.91,3.74,5.0,0.92,4.05,SEDANG,SINTETIS,3.74,True
+2026-01-14,pk-4,Kantong Kresek,Packaging,pack,3.74,0.0,1.03,2.71,5.0,0.93,2.92,TINGGI,SINTETIS,2.71,True
+2026-01-15,pk-4,Kantong Kresek,Packaging,pack,2.71,7.5,0.32,9.89,5.0,0.86,11.48,RENDAH,SINTETIS,9.89,True
+2026-01-16,pk-4,Kantong Kresek,Packaging,pack,9.89,0.0,1.35,8.54,5.0,0.93,9.15,RENDAH,SINTETIS,8.54,True
+2026-01-17,pk-4,Kantong Kresek,Packaging,pack,8.54,0.0,1.42,7.12,5.0,0.93,7.66,RENDAH,SINTETIS,7.12,True
+2026-01-18,pk-4,Kantong Kresek,Packaging,pack,7.12,0.0,0.98,6.14,5.0,1.0,6.13,SEDANG,SINTETIS,6.14,True
+2026-01-19,pk-4,Kantong Kresek,Packaging,pack,6.14,0.0,1.14,5.0,5.0,1.02,4.9,SEDANG,SINTETIS,5.0,True
+2026-01-20,pk-4,Kantong Kresek,Packaging,pack,5.0,0.0,1.41,3.59,5.0,1.09,3.28,SEDANG,SINTETIS,3.59,True
+2026-01-21,pk-4,Kantong Kresek,Packaging,pack,3.59,0.0,1.15,2.44,5.0,1.11,2.2,TINGGI,SINTETIS,2.44,True
+2026-01-22,pk-4,Kantong Kresek,Packaging,pack,2.44,7.5,0.48,9.46,5.0,1.13,8.35,RENDAH,SINTETIS,9.46,True
+2026-01-23,pk-4,Kantong Kresek,Packaging,pack,9.46,0.0,0.99,8.47,5.0,1.08,7.83,RENDAH,SINTETIS,8.47,True
+2026-01-24,pk-4,Kantong Kresek,Packaging,pack,8.47,0.0,1.03,7.44,5.0,1.03,7.25,RENDAH,SINTETIS,7.44,True
+2026-01-25,pk-4,Kantong Kresek,Packaging,pack,7.44,0.0,0.81,6.63,5.0,1.0,6.62,SEDANG,SINTETIS,6.63,True
+2026-01-26,pk-4,Kantong Kresek,Packaging,pack,6.63,0.0,1.18,5.45,5.0,1.01,5.41,SEDANG,SINTETIS,5.45,True
+2026-01-27,pk-4,Kantong Kresek,Packaging,pack,5.45,0.0,1.42,4.03,5.0,1.01,4.0,SEDANG,SINTETIS,4.03,True
+2026-01-28,pk-4,Kantong Kresek,Packaging,pack,4.03,0.0,1.41,2.62,5.0,1.05,2.51,TINGGI,SINTETIS,2.62,True
+2026-01-29,pk-4,Kantong Kresek,Packaging,pack,2.62,7.5,0.84,9.28,5.0,1.1,8.46,RENDAH,SINTETIS,9.28,True
+2026-01-30,pk-4,Kantong Kresek,Packaging,pack,9.28,0.0,0.44,8.84,5.0,1.02,8.68,RENDAH,SINTETIS,8.84,True
+2026-01-31,pk-4,Kantong Kresek,Packaging,pack,8.84,0.0,1.48,7.36,5.0,1.08,6.8,SEDANG,SINTETIS,7.36,True
+2026-02-01,pk-4,Kantong Kresek,Packaging,pack,7.36,0.0,1.31,6.05,5.0,1.15,5.24,SEDANG,SINTETIS,6.05,True
+2026-02-02,pk-4,Kantong Kresek,Packaging,pack,6.05,0.0,0.45,5.6,5.0,1.05,5.33,SEDANG,SINTETIS,5.6,True
+2026-02-03,pk-4,Kantong Kresek,Packaging,pack,5.6,0.0,1.41,4.19,5.0,1.05,4.0,SEDANG,SINTETIS,4.19,True
+2026-02-04,pk-4,Kantong Kresek,Packaging,pack,4.19,0.0,1.34,2.85,5.0,1.04,2.74,TINGGI,SINTETIS,2.85,True
+2026-02-05,pk-4,Kantong Kresek,Packaging,pack,2.85,7.5,0.92,9.43,5.0,1.05,8.98,RENDAH,SINTETIS,9.43,True
+2026-02-06,pk-4,Kantong Kresek,Packaging,pack,9.43,0.0,1.01,8.42,5.0,1.13,7.44,RENDAH,SINTETIS,8.42,True
+2026-02-07,pk-4,Kantong Kresek,Packaging,pack,8.42,0.0,0.78,7.64,5.0,1.03,7.41,RENDAH,SINTETIS,7.64,True
+2026-02-08,pk-4,Kantong Kresek,Packaging,pack,7.64,0.0,0.37,7.27,5.0,0.9,8.1,RENDAH,SINTETIS,7.27,True
+2026-02-09,pk-4,Kantong Kresek,Packaging,pack,7.27,0.0,0.7,6.57,5.0,0.93,7.04,RENDAH,SINTETIS,6.57,True
+2026-02-10,pk-4,Kantong Kresek,Packaging,pack,6.57,0.0,1.26,5.31,5.0,0.91,5.83,SEDANG,SINTETIS,5.31,True
+2026-02-11,pk-4,Kantong Kresek,Packaging,pack,5.31,0.0,0.31,5.0,5.0,0.76,6.54,SEDANG,SINTETIS,5.0,True
+2026-02-12,pk-4,Kantong Kresek,Packaging,pack,5.0,0.0,0.7,4.3,5.0,0.73,5.87,SEDANG,SINTETIS,4.3,True
+2026-02-13,pk-4,Kantong Kresek,Packaging,pack,4.3,0.0,0.78,3.52,5.0,0.7,5.03,SEDANG,SINTETIS,3.52,True
+2026-02-14,pk-4,Kantong Kresek,Packaging,pack,3.52,0.0,0.94,2.58,5.0,0.72,3.57,SEDANG,SINTETIS,2.58,True
+2026-02-15,pk-4,Kantong Kresek,Packaging,pack,2.58,7.5,1.4,8.68,5.0,0.87,9.98,RENDAH,SINTETIS,8.68,True
+2026-02-16,pk-4,Kantong Kresek,Packaging,pack,8.68,0.0,0.72,7.96,5.0,0.87,9.12,RENDAH,SINTETIS,7.96,True
+2026-02-17,pk-4,Kantong Kresek,Packaging,pack,7.96,0.0,0.72,7.24,5.0,0.8,9.1,RENDAH,SINTETIS,7.24,True
+2026-02-18,pk-4,Kantong Kresek,Packaging,pack,7.24,0.0,1.19,6.05,5.0,0.92,6.57,SEDANG,SINTETIS,6.05,True
+2026-02-19,pk-4,Kantong Kresek,Packaging,pack,6.05,0.0,0.84,5.21,5.0,0.94,5.53,SEDANG,SINTETIS,5.21,True
+2026-02-20,pk-4,Kantong Kresek,Packaging,pack,5.21,0.0,0.57,4.64,5.0,0.91,5.09,SEDANG,SINTETIS,4.64,True
+2026-02-21,pk-4,Kantong Kresek,Packaging,pack,4.64,0.0,0.84,3.8,5.0,0.9,4.24,SEDANG,SINTETIS,3.8,True
+2026-02-22,pk-4,Kantong Kresek,Packaging,pack,3.8,0.0,0.47,3.33,5.0,0.76,4.36,SEDANG,SINTETIS,3.33,True
+2026-02-23,pk-4,Kantong Kresek,Packaging,pack,3.33,7.5,0.51,10.32,5.0,0.73,14.05,RENDAH,SINTETIS,10.32,True
+2026-02-24,pk-4,Kantong Kresek,Packaging,pack,10.32,0.0,0.9,9.42,5.0,0.76,12.39,RENDAH,SINTETIS,9.42,True
+2026-02-25,pk-4,Kantong Kresek,Packaging,pack,9.42,0.0,0.8,8.62,5.0,0.7,12.24,RENDAH,SINTETIS,8.62,True
+2026-02-26,pk-4,Kantong Kresek,Packaging,pack,8.62,0.0,1.4,7.22,5.0,0.78,9.21,RENDAH,SINTETIS,7.22,True
+2026-02-27,pk-4,Kantong Kresek,Packaging,pack,7.22,0.0,0.73,6.49,5.0,0.81,8.04,RENDAH,SINTETIS,6.49,True
+2026-02-28,pk-4,Kantong Kresek,Packaging,pack,6.49,0.0,1.0,5.49,5.0,0.83,6.61,SEDANG,SINTETIS,5.49,True
+2026-03-01,pk-4,Kantong Kresek,Packaging,pack,5.49,0.0,1.06,4.43,5.0,0.91,4.85,SEDANG,SINTETIS,4.43,True
+2026-01-01,pk-5,Stiker Sabangdor,Packaging,pcs,110.0,0.0,3.16,106.84,50.0,3.16,33.81,RENDAH,SINTETIS,106.84,True
+2026-01-02,pk-5,Stiker Sabangdor,Packaging,pcs,106.84,0.0,10.96,95.88,50.0,7.06,13.58,RENDAH,SINTETIS,95.88,True
+2026-01-03,pk-5,Stiker Sabangdor,Packaging,pcs,95.88,0.0,5.14,90.74,50.0,6.42,14.13,RENDAH,SINTETIS,90.74,True
+2026-01-04,pk-5,Stiker Sabangdor,Packaging,pcs,90.74,0.0,14.53,76.21,50.0,8.45,9.02,RENDAH,SINTETIS,76.21,True
+2026-01-05,pk-5,Stiker Sabangdor,Packaging,pcs,76.21,0.0,4.78,71.43,50.0,7.71,9.26,RENDAH,SINTETIS,71.43,True
+2026-01-06,pk-5,Stiker Sabangdor,Packaging,pcs,71.43,0.0,7.98,63.45,50.0,7.76,8.18,RENDAH,SINTETIS,63.45,True
+2026-01-07,pk-5,Stiker Sabangdor,Packaging,pcs,63.45,0.0,4.02,59.43,50.0,7.22,8.23,RENDAH,SINTETIS,59.43,True
+2026-01-08,pk-5,Stiker Sabangdor,Packaging,pcs,59.43,0.0,14.96,44.47,50.0,8.91,4.99,SEDANG,SINTETIS,44.47,True
+2026-01-09,pk-5,Stiker Sabangdor,Packaging,pcs,44.47,0.0,9.03,35.44,50.0,8.63,4.1,SEDANG,SINTETIS,35.44,True
+2026-01-10,pk-5,Stiker Sabangdor,Packaging,pcs,35.44,0.0,10.14,25.3,50.0,9.35,2.71,TINGGI,SINTETIS,25.3,True
+2026-01-11,pk-5,Stiker Sabangdor,Packaging,pcs,25.3,75.0,3.8,96.5,50.0,7.82,12.35,RENDAH,SINTETIS,96.5,True
+2026-01-12,pk-5,Stiker Sabangdor,Packaging,pcs,96.5,0.0,12.0,84.5,50.0,8.85,9.55,RENDAH,SINTETIS,84.5,True
+2026-01-13,pk-5,Stiker Sabangdor,Packaging,pcs,84.5,0.0,5.52,78.98,50.0,8.5,9.3,RENDAH,SINTETIS,78.98,True
+2026-01-14,pk-5,Stiker Sabangdor,Packaging,pcs,78.98,0.0,13.78,65.2,50.0,9.89,6.59,SEDANG,SINTETIS,65.2,True
+2026-01-15,pk-5,Stiker Sabangdor,Packaging,pcs,65.2,0.0,5.46,59.74,50.0,8.53,7.0,RENDAH,SINTETIS,59.74,True
+2026-01-16,pk-5,Stiker Sabangdor,Packaging,pcs,59.74,0.0,5.29,54.45,50.0,8.0,6.81,SEDANG,SINTETIS,54.45,True
+2026-01-17,pk-5,Stiker Sabangdor,Packaging,pcs,54.45,0.0,3.44,51.01,50.0,7.04,7.24,RENDAH,SINTETIS,51.01,True
+2026-01-18,pk-5,Stiker Sabangdor,Packaging,pcs,51.01,0.0,8.66,42.35,50.0,7.74,5.47,SEDANG,SINTETIS,42.35,True
+2026-01-19,pk-5,Stiker Sabangdor,Packaging,pcs,42.35,0.0,9.78,32.57,50.0,7.42,4.39,SEDANG,SINTETIS,32.57,True
+2026-01-20,pk-5,Stiker Sabangdor,Packaging,pcs,32.57,75.0,3.79,103.78,50.0,7.17,14.47,RENDAH,SINTETIS,103.78,True
+2026-01-21,pk-5,Stiker Sabangdor,Packaging,pcs,103.78,0.0,12.31,91.47,50.0,6.96,13.14,RENDAH,SINTETIS,91.47,True
+2026-01-22,pk-5,Stiker Sabangdor,Packaging,pcs,91.47,0.0,8.44,83.03,50.0,7.39,11.24,RENDAH,SINTETIS,83.03,True
+2026-01-23,pk-5,Stiker Sabangdor,Packaging,pcs,83.03,0.0,9.29,73.74,50.0,7.96,9.27,RENDAH,SINTETIS,73.74,True
+2026-01-24,pk-5,Stiker Sabangdor,Packaging,pcs,73.74,0.0,8.29,65.45,50.0,8.65,7.57,RENDAH,SINTETIS,65.45,True
+2026-01-25,pk-5,Stiker Sabangdor,Packaging,pcs,65.45,0.0,7.81,57.64,50.0,8.53,6.76,SEDANG,SINTETIS,57.64,True
+2026-01-26,pk-5,Stiker Sabangdor,Packaging,pcs,57.64,0.0,9.72,47.92,50.0,8.52,5.62,SEDANG,SINTETIS,47.92,True
+2026-01-27,pk-5,Stiker Sabangdor,Packaging,pcs,47.92,0.0,4.86,43.06,50.0,8.67,4.96,SEDANG,SINTETIS,43.06,True
+2026-01-28,pk-5,Stiker Sabangdor,Packaging,pcs,43.06,0.0,5.18,37.88,50.0,7.66,4.95,SEDANG,SINTETIS,37.88,True
+2026-01-29,pk-5,Stiker Sabangdor,Packaging,pcs,37.88,0.0,13.34,24.54,50.0,8.36,2.94,TINGGI,SINTETIS,24.54,True
+2026-01-30,pk-5,Stiker Sabangdor,Packaging,pcs,24.54,75.0,14.35,85.19,50.0,9.08,9.38,RENDAH,SINTETIS,85.19,True
+2026-01-31,pk-5,Stiker Sabangdor,Packaging,pcs,85.19,0.0,7.48,77.71,50.0,8.96,8.67,RENDAH,SINTETIS,77.71,True
+2026-02-01,pk-5,Stiker Sabangdor,Packaging,pcs,77.71,0.0,6.25,71.46,50.0,8.74,8.18,RENDAH,SINTETIS,71.46,True
+2026-02-02,pk-5,Stiker Sabangdor,Packaging,pcs,71.46,0.0,10.73,60.73,50.0,8.88,6.84,SEDANG,SINTETIS,60.73,True
+2026-02-03,pk-5,Stiker Sabangdor,Packaging,pcs,60.73,0.0,7.9,52.83,50.0,9.32,5.67,SEDANG,SINTETIS,52.83,True
+2026-02-04,pk-5,Stiker Sabangdor,Packaging,pcs,52.83,0.0,3.3,49.53,50.0,9.05,5.47,SEDANG,SINTETIS,49.53,True
+2026-02-05,pk-5,Stiker Sabangdor,Packaging,pcs,49.53,0.0,4.87,44.66,50.0,7.84,5.7,SEDANG,SINTETIS,44.66,True
+2026-02-06,pk-5,Stiker Sabangdor,Packaging,pcs,44.66,0.0,11.59,33.07,50.0,7.45,4.44,SEDANG,SINTETIS,33.07,True
+2026-02-07,pk-5,Stiker Sabangdor,Packaging,pcs,33.07,75.0,10.91,97.16,50.0,7.94,12.24,RENDAH,SINTETIS,97.16,True
+2026-02-08,pk-5,Stiker Sabangdor,Packaging,pcs,97.16,0.0,3.33,93.83,50.0,7.52,12.48,RENDAH,SINTETIS,93.83,True
+2026-02-09,pk-5,Stiker Sabangdor,Packaging,pcs,93.83,0.0,5.66,88.17,50.0,6.79,12.98,RENDAH,SINTETIS,88.17,True
+2026-02-10,pk-5,Stiker Sabangdor,Packaging,pcs,88.17,0.0,5.77,82.4,50.0,6.49,12.7,RENDAH,SINTETIS,82.4,True
+2026-02-11,pk-5,Stiker Sabangdor,Packaging,pcs,82.4,0.0,11.06,71.34,50.0,7.6,9.39,RENDAH,SINTETIS,71.34,True
+2026-02-12,pk-5,Stiker Sabangdor,Packaging,pcs,71.34,0.0,3.24,68.1,50.0,7.37,9.25,RENDAH,SINTETIS,68.1,True
+2026-02-13,pk-5,Stiker Sabangdor,Packaging,pcs,68.1,0.0,4.25,63.85,50.0,6.32,10.11,RENDAH,SINTETIS,63.85,True
+2026-02-14,pk-5,Stiker Sabangdor,Packaging,pcs,63.85,0.0,12.6,51.25,50.0,6.56,7.81,RENDAH,SINTETIS,51.25,True
+2026-02-15,pk-5,Stiker Sabangdor,Packaging,pcs,51.25,0.0,5.14,46.11,50.0,6.82,6.76,SEDANG,SINTETIS,46.11,True
+2026-02-16,pk-5,Stiker Sabangdor,Packaging,pcs,46.11,0.0,10.83,35.28,50.0,7.56,4.67,SEDANG,SINTETIS,35.28,True
+2026-02-17,pk-5,Stiker Sabangdor,Packaging,pcs,35.28,0.0,5.86,29.42,50.0,7.57,3.89,SEDANG,SINTETIS,29.42,True
+2026-02-18,pk-5,Stiker Sabangdor,Packaging,pcs,29.42,75.0,4.19,100.23,50.0,6.59,15.22,RENDAH,SINTETIS,100.23,True
+2026-02-19,pk-5,Stiker Sabangdor,Packaging,pcs,100.23,0.0,5.92,94.31,50.0,6.97,13.53,RENDAH,SINTETIS,94.31,True
+2026-02-20,pk-5,Stiker Sabangdor,Packaging,pcs,94.31,0.0,11.67,82.64,50.0,8.03,10.29,RENDAH,SINTETIS,82.64,True
+2026-02-21,pk-5,Stiker Sabangdor,Packaging,pcs,82.64,0.0,13.27,69.37,50.0,8.13,8.54,RENDAH,SINTETIS,69.37,True
+2026-02-22,pk-5,Stiker Sabangdor,Packaging,pcs,69.37,0.0,12.96,56.41,50.0,9.24,6.1,SEDANG,SINTETIS,56.41,True
+2026-02-23,pk-5,Stiker Sabangdor,Packaging,pcs,56.41,0.0,7.77,48.64,50.0,8.81,5.52,SEDANG,SINTETIS,48.64,True
+2026-02-24,pk-5,Stiker Sabangdor,Packaging,pcs,48.64,0.0,11.02,37.62,50.0,9.54,3.94,SEDANG,SINTETIS,37.62,True
+2026-02-25,pk-5,Stiker Sabangdor,Packaging,pcs,37.62,0.0,5.46,32.16,50.0,9.72,3.31,SEDANG,SINTETIS,32.16,True
+2026-02-26,pk-5,Stiker Sabangdor,Packaging,pcs,32.16,75.0,6.52,100.64,50.0,9.81,10.26,RENDAH,SINTETIS,100.64,True
+2026-02-27,pk-5,Stiker Sabangdor,Packaging,pcs,100.64,0.0,13.76,86.88,50.0,10.11,8.59,RENDAH,SINTETIS,86.88,True
+2026-02-28,pk-5,Stiker Sabangdor,Packaging,pcs,86.88,0.0,3.16,83.72,50.0,8.66,9.66,RENDAH,SINTETIS,83.72,True
+2026-03-01,pk-5,Stiker Sabangdor,Packaging,pcs,83.72,0.0,4.03,79.69,50.0,7.39,10.79,RENDAH,SINTETIS,79.69,True
+2026-01-01,pk-6,Tisu / Garpu Mini,Packaging,pack,7.0,0.0,0.55,6.45,4.0,0.55,11.73,RENDAH,SINTETIS,6.45,True
+2026-01-02,pk-6,Tisu / Garpu Mini,Packaging,pack,6.45,0.0,0.33,6.12,4.0,0.44,13.91,RENDAH,SINTETIS,6.12,True
+2026-01-03,pk-6,Tisu / Garpu Mini,Packaging,pack,6.12,0.0,0.52,5.6,4.0,0.47,12.0,RENDAH,SINTETIS,5.6,True
+2026-01-04,pk-6,Tisu / Garpu Mini,Packaging,pack,5.6,0.0,1.0,4.6,4.0,0.6,7.67,RENDAH,SINTETIS,4.6,True
+2026-01-05,pk-6,Tisu / Garpu Mini,Packaging,pack,4.6,0.0,0.81,3.79,4.0,0.64,5.9,SEDANG,SINTETIS,3.79,True
+2026-01-06,pk-6,Tisu / Garpu Mini,Packaging,pack,3.79,0.0,1.37,2.42,4.0,0.76,3.17,SEDANG,SINTETIS,2.42,True
+2026-01-07,pk-6,Tisu / Garpu Mini,Packaging,pack,2.42,6.0,1.28,7.14,4.0,0.84,8.53,RENDAH,SINTETIS,7.14,True
+2026-01-08,pk-6,Tisu / Garpu Mini,Packaging,pack,7.14,0.0,0.71,6.43,4.0,0.86,7.48,RENDAH,SINTETIS,6.43,True
+2026-01-09,pk-6,Tisu / Garpu Mini,Packaging,pack,6.43,0.0,0.61,5.82,4.0,0.9,6.47,SEDANG,SINTETIS,5.82,True
+2026-01-10,pk-6,Tisu / Garpu Mini,Packaging,pack,5.82,0.0,0.76,5.06,4.0,0.93,5.42,SEDANG,SINTETIS,5.06,True
+2026-01-11,pk-6,Tisu / Garpu Mini,Packaging,pack,5.06,0.0,1.01,4.05,4.0,0.94,4.33,SEDANG,SINTETIS,4.05,True
+2026-01-12,pk-6,Tisu / Garpu Mini,Packaging,pack,4.05,0.0,0.62,3.43,4.0,0.91,3.78,SEDANG,SINTETIS,3.43,True
+2026-01-13,pk-6,Tisu / Garpu Mini,Packaging,pack,3.43,0.0,1.05,2.38,4.0,0.86,2.76,TINGGI,SINTETIS,2.38,True
+2026-01-14,pk-6,Tisu / Garpu Mini,Packaging,pack,2.38,6.0,0.79,7.59,4.0,0.79,9.57,RENDAH,SINTETIS,7.59,True
+2026-01-15,pk-6,Tisu / Garpu Mini,Packaging,pack,7.59,0.0,0.96,6.63,4.0,0.83,8.0,RENDAH,SINTETIS,6.63,True
+2026-01-16,pk-6,Tisu / Garpu Mini,Packaging,pack,6.63,0.0,0.82,5.81,4.0,0.86,6.77,SEDANG,SINTETIS,5.81,True
+2026-01-17,pk-6,Tisu / Garpu Mini,Packaging,pack,5.81,0.0,0.65,5.16,4.0,0.84,6.12,SEDANG,SINTETIS,5.16,True
+2026-01-18,pk-6,Tisu / Garpu Mini,Packaging,pack,5.16,0.0,1.44,3.72,4.0,0.9,4.11,SEDANG,SINTETIS,3.72,True
+2026-01-19,pk-6,Tisu / Garpu Mini,Packaging,pack,3.72,0.0,1.22,2.5,4.0,0.99,2.53,TINGGI,SINTETIS,2.5,True
+2026-01-20,pk-6,Tisu / Garpu Mini,Packaging,pack,2.5,6.0,0.47,8.03,4.0,0.91,8.85,RENDAH,SINTETIS,8.03,True
+2026-01-21,pk-6,Tisu / Garpu Mini,Packaging,pack,8.03,0.0,1.34,6.69,4.0,0.99,6.79,SEDANG,SINTETIS,6.69,True
+2026-01-22,pk-6,Tisu / Garpu Mini,Packaging,pack,6.69,0.0,0.88,5.81,4.0,0.97,5.96,SEDANG,SINTETIS,5.81,True
+2026-01-23,pk-6,Tisu / Garpu Mini,Packaging,pack,5.81,0.0,1.37,4.44,4.0,1.05,4.22,SEDANG,SINTETIS,4.44,True
+2026-01-24,pk-6,Tisu / Garpu Mini,Packaging,pack,4.44,0.0,1.26,3.18,4.0,1.14,2.79,TINGGI,SINTETIS,3.18,True
+2026-01-25,pk-6,Tisu / Garpu Mini,Packaging,pack,3.18,0.0,0.81,2.37,4.0,1.05,2.26,TINGGI,SINTETIS,2.37,True
+2026-01-26,pk-6,Tisu / Garpu Mini,Packaging,pack,2.37,6.0,0.33,8.04,4.0,0.92,8.71,RENDAH,SINTETIS,8.04,True
+2026-01-27,pk-6,Tisu / Garpu Mini,Packaging,pack,8.04,0.0,0.62,7.42,4.0,0.94,7.86,RENDAH,SINTETIS,7.42,True
+2026-01-28,pk-6,Tisu / Garpu Mini,Packaging,pack,7.42,0.0,0.95,6.47,4.0,0.89,7.28,RENDAH,SINTETIS,6.47,True
+2026-01-29,pk-6,Tisu / Garpu Mini,Packaging,pack,6.47,0.0,1.06,5.41,4.0,0.91,5.92,SEDANG,SINTETIS,5.41,True
+2026-01-30,pk-6,Tisu / Garpu Mini,Packaging,pack,5.41,0.0,0.61,4.8,4.0,0.81,5.96,SEDANG,SINTETIS,4.8,True
+2026-01-31,pk-6,Tisu / Garpu Mini,Packaging,pack,4.8,0.0,0.47,4.33,4.0,0.69,6.25,SEDANG,SINTETIS,4.33,True
+2026-02-01,pk-6,Tisu / Garpu Mini,Packaging,pack,4.33,0.0,1.3,3.03,4.0,0.76,3.97,SEDANG,SINTETIS,3.03,True
+2026-02-02,pk-6,Tisu / Garpu Mini,Packaging,pack,3.03,0.0,1.48,1.55,4.0,0.93,1.67,TINGGI,SINTETIS,1.55,True
+2026-02-03,pk-6,Tisu / Garpu Mini,Packaging,pack,1.55,6.0,0.93,6.62,4.0,0.97,6.81,SEDANG,SINTETIS,6.62,True
+2026-02-04,pk-6,Tisu / Garpu Mini,Packaging,pack,6.62,0.0,0.51,6.11,4.0,0.91,6.72,SEDANG,SINTETIS,6.11,True
+2026-02-05,pk-6,Tisu / Garpu Mini,Packaging,pack,6.11,0.0,0.63,5.48,4.0,0.85,6.47,SEDANG,SINTETIS,5.48,True
+2026-02-06,pk-6,Tisu / Garpu Mini,Packaging,pack,5.48,0.0,0.32,5.16,4.0,0.81,6.4,SEDANG,SINTETIS,5.16,True
+2026-02-07,pk-6,Tisu / Garpu Mini,Packaging,pack,5.16,0.0,1.4,3.76,4.0,0.94,4.01,SEDANG,SINTETIS,3.76,True
+2026-02-08,pk-6,Tisu / Garpu Mini,Packaging,pack,3.76,0.0,0.44,3.32,4.0,0.82,4.07,SEDANG,SINTETIS,3.32,True
+2026-02-09,pk-6,Tisu / Garpu Mini,Packaging,pack,3.32,0.0,0.99,2.33,4.0,0.75,3.12,SEDANG,SINTETIS,2.33,True
+2026-02-10,pk-6,Tisu / Garpu Mini,Packaging,pack,2.33,6.0,0.63,7.7,4.0,0.7,10.96,RENDAH,SINTETIS,7.7,True
+2026-02-11,pk-6,Tisu / Garpu Mini,Packaging,pack,7.7,0.0,0.97,6.73,4.0,0.77,8.76,RENDAH,SINTETIS,6.73,True
+2026-02-12,pk-6,Tisu / Garpu Mini,Packaging,pack,6.73,0.0,1.08,5.65,4.0,0.83,6.78,SEDANG,SINTETIS,5.65,True
+2026-02-13,pk-6,Tisu / Garpu Mini,Packaging,pack,5.65,0.0,1.3,4.35,4.0,0.97,4.47,SEDANG,SINTETIS,4.35,True
+2026-02-14,pk-6,Tisu / Garpu Mini,Packaging,pack,4.35,0.0,0.55,3.8,4.0,0.85,4.46,SEDANG,SINTETIS,3.8,True
+2026-02-15,pk-6,Tisu / Garpu Mini,Packaging,pack,3.8,0.0,0.31,3.49,4.0,0.83,4.19,SEDANG,SINTETIS,3.49,True
+2026-02-16,pk-6,Tisu / Garpu Mini,Packaging,pack,3.49,0.0,0.46,3.03,4.0,0.76,4.0,SEDANG,SINTETIS,3.03,True
+2026-02-17,pk-6,Tisu / Garpu Mini,Packaging,pack,3.03,0.0,1.38,1.65,4.0,0.86,1.91,TINGGI,SINTETIS,1.65,True
+2026-02-18,pk-6,Tisu / Garpu Mini,Packaging,pack,1.65,6.0,1.35,6.3,4.0,0.92,6.86,SEDANG,SINTETIS,6.3,True
+2026-02-19,pk-6,Tisu / Garpu Mini,Packaging,pack,6.3,0.0,1.02,5.28,4.0,0.91,5.8,SEDANG,SINTETIS,5.28,True
+2026-02-20,pk-6,Tisu / Garpu Mini,Packaging,pack,5.28,0.0,1.02,4.26,4.0,0.87,4.9,SEDANG,SINTETIS,4.26,True
+2026-02-21,pk-6,Tisu / Garpu Mini,Packaging,pack,4.26,0.0,1.1,3.16,4.0,0.95,3.33,SEDANG,SINTETIS,3.16,True
+2026-02-22,pk-6,Tisu / Garpu Mini,Packaging,pack,3.16,0.0,0.51,2.65,4.0,0.98,2.71,TINGGI,SINTETIS,2.65,True
+2026-02-23,pk-6,Tisu / Garpu Mini,Packaging,pack,2.65,6.0,1.4,7.25,4.0,1.11,6.52,SEDANG,SINTETIS,7.25,True
+2026-02-24,pk-6,Tisu / Garpu Mini,Packaging,pack,7.25,0.0,0.8,6.45,4.0,1.03,6.27,SEDANG,SINTETIS,6.45,True
+2026-02-25,pk-6,Tisu / Garpu Mini,Packaging,pack,6.45,0.0,0.76,5.69,4.0,0.94,6.03,SEDANG,SINTETIS,5.69,True
+2026-02-26,pk-6,Tisu / Garpu Mini,Packaging,pack,5.69,0.0,0.92,4.77,4.0,0.93,5.13,SEDANG,SINTETIS,4.77,True
+2026-02-27,pk-6,Tisu / Garpu Mini,Packaging,pack,4.77,0.0,0.36,4.41,4.0,0.84,5.28,SEDANG,SINTETIS,4.41,True
+2026-02-28,pk-6,Tisu / Garpu Mini,Packaging,pack,4.41,0.0,0.5,3.91,4.0,0.75,5.21,SEDANG,SINTETIS,3.91,True
+2026-03-01,pk-6,Tisu / Garpu Mini,Packaging,pack,3.91,0.0,1.19,2.72,4.0,0.85,3.21,SEDANG,SINTETIS,2.72,True
+2026-01-01,op-1,Gas LPG 3kg,Operasional,tabung,3.0,0.0,0.4,2.6,2.0,0.4,6.5,SEDANG,SINTETIS,2.6,True
+2026-01-02,op-1,Gas LPG 3kg,Operasional,tabung,2.6,0.0,1.02,1.58,2.0,0.71,2.23,TINGGI,SINTETIS,1.58,True
+2026-01-03,op-1,Gas LPG 3kg,Operasional,tabung,1.58,0.0,0.59,0.99,2.0,0.67,1.48,TINGGI,SINTETIS,0.99,True
+2026-01-04,op-1,Gas LPG 3kg,Operasional,tabung,0.99,3.0,0.77,3.22,2.0,0.7,4.63,SEDANG,SINTETIS,3.22,True
+2026-01-05,op-1,Gas LPG 3kg,Operasional,tabung,3.22,0.0,0.65,2.57,2.0,0.69,3.75,SEDANG,SINTETIS,2.57,True
+2026-01-06,op-1,Gas LPG 3kg,Operasional,tabung,2.57,0.0,0.73,1.84,2.0,0.69,2.65,TINGGI,SINTETIS,1.84,True
+2026-01-07,op-1,Gas LPG 3kg,Operasional,tabung,1.84,0.0,1.16,0.68,2.0,0.76,0.89,TINGGI,SINTETIS,0.68,True
+2026-01-08,op-1,Gas LPG 3kg,Operasional,tabung,0.68,3.0,0.66,3.02,2.0,0.8,3.79,SEDANG,SINTETIS,3.02,True
+2026-01-09,op-1,Gas LPG 3kg,Operasional,tabung,3.02,0.0,0.98,2.04,2.0,0.79,2.58,TINGGI,SINTETIS,2.04,True
+2026-01-10,op-1,Gas LPG 3kg,Operasional,tabung,2.04,0.0,0.87,1.17,2.0,0.83,1.41,TINGGI,SINTETIS,1.17,True
+2026-01-11,op-1,Gas LPG 3kg,Operasional,tabung,1.17,3.0,1.1,3.07,2.0,0.88,3.49,SEDANG,SINTETIS,3.07,True
+2026-01-12,op-1,Gas LPG 3kg,Operasional,tabung,3.07,0.0,1.42,1.65,2.0,0.99,1.67,TINGGI,SINTETIS,1.65,True
+2026-01-13,op-1,Gas LPG 3kg,Operasional,tabung,1.65,0.0,1.18,0.47,2.0,1.05,0.45,TINGGI,SINTETIS,0.47,True
+2026-01-14,op-1,Gas LPG 3kg,Operasional,tabung,0.47,3.0,0.56,2.91,2.0,0.97,3.01,SEDANG,SINTETIS,2.91,True
+2026-01-15,op-1,Gas LPG 3kg,Operasional,tabung,2.91,0.0,0.34,2.57,2.0,0.92,2.79,TINGGI,SINTETIS,2.57,True
+2026-01-16,op-1,Gas LPG 3kg,Operasional,tabung,2.57,0.0,0.61,1.96,2.0,0.87,2.26,TINGGI,SINTETIS,1.96,True
+2026-01-17,op-1,Gas LPG 3kg,Operasional,tabung,1.96,0.0,1.01,0.95,2.0,0.89,1.07,TINGGI,SINTETIS,0.95,True
+2026-01-18,op-1,Gas LPG 3kg,Operasional,tabung,0.95,3.0,0.36,3.59,2.0,0.78,4.59,SEDANG,SINTETIS,3.59,True
+2026-01-19,op-1,Gas LPG 3kg,Operasional,tabung,3.59,0.0,0.9,2.69,2.0,0.71,3.8,SEDANG,SINTETIS,2.69,True
+2026-01-20,op-1,Gas LPG 3kg,Operasional,tabung,2.69,0.0,1.02,1.67,2.0,0.69,2.44,TINGGI,SINTETIS,1.67,True
+2026-01-21,op-1,Gas LPG 3kg,Operasional,tabung,1.67,0.0,0.7,0.97,2.0,0.71,1.37,TINGGI,SINTETIS,0.97,True
+2026-01-22,op-1,Gas LPG 3kg,Operasional,tabung,0.97,3.0,1.23,2.74,2.0,0.83,3.29,SEDANG,SINTETIS,2.74,True
+2026-01-23,op-1,Gas LPG 3kg,Operasional,tabung,2.74,0.0,0.43,2.31,2.0,0.81,2.86,TINGGI,SINTETIS,2.31,True
+2026-01-24,op-1,Gas LPG 3kg,Operasional,tabung,2.31,0.0,0.39,1.92,2.0,0.72,2.67,TINGGI,SINTETIS,1.92,True
+2026-01-25,op-1,Gas LPG 3kg,Operasional,tabung,1.92,0.0,1.17,0.75,2.0,0.83,0.9,TINGGI,SINTETIS,0.75,True
+2026-01-26,op-1,Gas LPG 3kg,Operasional,tabung,0.75,3.0,0.89,2.86,2.0,0.83,3.43,SEDANG,SINTETIS,2.86,True
+2026-01-27,op-1,Gas LPG 3kg,Operasional,tabung,2.86,0.0,1.13,1.73,2.0,0.85,2.04,TINGGI,SINTETIS,1.73,True
+2026-01-28,op-1,Gas LPG 3kg,Operasional,tabung,1.73,0.0,0.82,0.91,2.0,0.87,1.05,TINGGI,SINTETIS,0.91,True
+2026-01-29,op-1,Gas LPG 3kg,Operasional,tabung,0.91,3.0,0.6,3.31,2.0,0.78,4.27,SEDANG,SINTETIS,3.31,True
+2026-01-30,op-1,Gas LPG 3kg,Operasional,tabung,3.31,0.0,1.28,2.03,2.0,0.9,2.26,TINGGI,SINTETIS,2.03,True
+2026-01-31,op-1,Gas LPG 3kg,Operasional,tabung,2.03,0.0,1.26,0.77,2.0,1.02,0.75,TINGGI,SINTETIS,0.77,True
+2026-02-01,op-1,Gas LPG 3kg,Operasional,tabung,0.77,3.0,1.13,2.64,2.0,1.02,2.6,TINGGI,SINTETIS,2.64,True
+2026-02-02,op-1,Gas LPG 3kg,Operasional,tabung,2.64,0.0,0.63,2.01,2.0,0.98,2.05,TINGGI,SINTETIS,2.01,True
+2026-02-03,op-1,Gas LPG 3kg,Operasional,tabung,2.01,0.0,1.01,1.0,2.0,0.96,1.04,TINGGI,SINTETIS,1.0,True
+2026-02-04,op-1,Gas LPG 3kg,Operasional,tabung,1.0,3.0,0.73,3.27,2.0,0.95,3.45,SEDANG,SINTETIS,3.27,True
+2026-02-05,op-1,Gas LPG 3kg,Operasional,tabung,3.27,0.0,0.41,2.86,2.0,0.92,3.1,SEDANG,SINTETIS,2.86,True
+2026-02-06,op-1,Gas LPG 3kg,Operasional,tabung,2.86,0.0,1.4,1.46,2.0,0.94,1.56,TINGGI,SINTETIS,1.46,True
+2026-02-07,op-1,Gas LPG 3kg,Operasional,tabung,1.46,0.0,0.46,1.0,2.0,0.82,1.21,TINGGI,SINTETIS,1.0,True
+2026-02-08,op-1,Gas LPG 3kg,Operasional,tabung,1.0,3.0,1.44,2.56,2.0,0.87,2.95,TINGGI,SINTETIS,2.56,True
+2026-02-09,op-1,Gas LPG 3kg,Operasional,tabung,2.56,0.0,0.84,1.72,2.0,0.9,1.91,TINGGI,SINTETIS,1.72,True
+2026-02-10,op-1,Gas LPG 3kg,Operasional,tabung,1.72,0.0,0.52,1.2,2.0,0.83,1.45,TINGGI,SINTETIS,1.2,True
+2026-02-11,op-1,Gas LPG 3kg,Operasional,tabung,1.2,3.0,0.95,3.25,2.0,0.86,3.78,SEDANG,SINTETIS,3.25,True
+2026-02-12,op-1,Gas LPG 3kg,Operasional,tabung,3.25,0.0,1.35,1.9,2.0,0.99,1.91,TINGGI,SINTETIS,1.9,True
+2026-02-13,op-1,Gas LPG 3kg,Operasional,tabung,1.9,0.0,1.18,0.72,2.0,0.96,0.75,TINGGI,SINTETIS,0.72,True
+2026-02-14,op-1,Gas LPG 3kg,Operasional,tabung,0.72,3.0,1.27,2.45,2.0,1.08,2.27,TINGGI,SINTETIS,2.45,True
+2026-02-15,op-1,Gas LPG 3kg,Operasional,tabung,2.45,0.0,1.09,1.36,2.0,1.03,1.32,TINGGI,SINTETIS,1.36,True
+2026-02-16,op-1,Gas LPG 3kg,Operasional,tabung,1.36,3.0,1.13,3.23,2.0,1.07,3.02,SEDANG,SINTETIS,3.23,True
+2026-02-17,op-1,Gas LPG 3kg,Operasional,tabung,3.23,0.0,1.32,1.91,2.0,1.18,1.61,TINGGI,SINTETIS,1.91,True
+2026-02-18,op-1,Gas LPG 3kg,Operasional,tabung,1.91,0.0,0.6,1.31,2.0,1.13,1.15,TINGGI,SINTETIS,1.31,True
+2026-02-19,op-1,Gas LPG 3kg,Operasional,tabung,1.31,3.0,0.89,3.42,2.0,1.07,3.2,SEDANG,SINTETIS,3.42,True
+2026-02-20,op-1,Gas LPG 3kg,Operasional,tabung,3.42,0.0,0.57,2.85,2.0,0.98,2.9,TINGGI,SINTETIS,2.85,True
+2026-02-21,op-1,Gas LPG 3kg,Operasional,tabung,2.85,0.0,1.49,1.36,2.0,1.01,1.34,TINGGI,SINTETIS,1.36,True
+2026-02-22,op-1,Gas LPG 3kg,Operasional,tabung,1.36,3.0,1.43,2.93,2.0,1.06,2.76,TINGGI,SINTETIS,2.93,True
+2026-02-23,op-1,Gas LPG 3kg,Operasional,tabung,2.93,0.0,0.35,2.58,2.0,0.95,2.72,TINGGI,SINTETIS,2.58,True
+2026-02-24,op-1,Gas LPG 3kg,Operasional,tabung,2.58,0.0,1.15,1.43,2.0,0.93,1.54,TINGGI,SINTETIS,1.43,True
+2026-02-25,op-1,Gas LPG 3kg,Operasional,tabung,1.43,0.0,1.41,0.02,2.0,1.04,0.02,TINGGI,SINTETIS,0.02,True
+2026-02-26,op-1,Gas LPG 3kg,Operasional,tabung,0.02,3.0,0.52,2.5,2.0,0.99,2.53,TINGGI,SINTETIS,2.5,True
+2026-02-27,op-1,Gas LPG 3kg,Operasional,tabung,2.5,0.0,0.98,1.52,2.0,1.05,1.45,TINGGI,SINTETIS,1.52,True
+2026-02-28,op-1,Gas LPG 3kg,Operasional,tabung,1.52,0.0,1.4,0.12,2.0,1.03,0.12,TINGGI,SINTETIS,0.12,True
+2026-03-01,op-1,Gas LPG 3kg,Operasional,tabung,0.12,3.0,0.34,2.78,2.0,0.88,3.16,SEDANG,SINTETIS,2.78,True

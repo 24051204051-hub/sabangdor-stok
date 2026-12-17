@@ -1,0 +1,4 @@
+itemId,itemName,unit,stokAkhir,minStock,kebutuhanRestock,statusStock,rekomendasi
+bb-4,Bakpao Mentah,pcs,14.0,20,6.0,DI BAWAH MINIMUM,Lakukan pemeriksaan dan pertimbangkan restock
+bb-7,Keju Topping,pack,3.0,4,1.0,DI BAWAH MINIMUM,Lakukan pemeriksaan dan pertimbangkan restock
+pk-2,Cup Saus,pcs,40.0,50,10.0,DI BAWAH MINIMUM,Lakukan pemeriksaan dan pertimbangkan restock

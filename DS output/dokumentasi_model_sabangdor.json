@@ -1,0 +1,37 @@
+{
+    "nama_model": "Random Forest",
+    "nama_proyek": "Sabangdor",
+    "target": "labelRisiko",
+    "kelas_prediksi": [
+        "RENDAH",
+        "SEDANG",
+        "TINGGI"
+    ],
+    "fitur": [
+        "stokAwal",
+        "stokMasuk",
+        "pemakaian",
+        "stokAkhir",
+        "minStock",
+        "rataPemakaian"
+    ],
+    "jumlah_estimators": 100,
+    "random_state": 42,
+    "versi_scikit_learn": "1.6.1",
+    "aturan_label": {
+        "TINGGI": "estimasiHariHabis <= 3",
+        "SEDANG": "3 < estimasiHariHabis <= 7",
+        "RENDAH": "estimasiHariHabis > 7"
+    },
+    "metrik_testing": {
+        "accuracy": 0.9167,
+        "precision_macro": 0.9279,
+        "recall_macro": 0.913,
+        "f1_macro": 0.92
+    },
+    "jumlah_data": {
+        "training": 816,
+        "testing": 204
+    },
+    "jenis_data": "SINTETIS"
+}
